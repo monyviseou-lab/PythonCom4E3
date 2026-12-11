@@ -1,0 +1,297 @@
+{
+  "name": "platformdirs",
+  "version": "4.14.4",
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "platformdirs-4.14.4-py311haa95532_0.conda",
+  "md5": "2b7e28eaf641949b1ce1ecdfc1de81cf",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/platformdirs-4.14.4-py311haa95532_0.conda",
+  "sha256": "b5e99cb0c799af7429737b27d5666b24071951ab713174e8f4ab410f255ca62f",
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1793879153000,
+  "size": 108088,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\platformdirs-4.14.4-py311haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\platformdirs-4.14.4-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/INSTALLER",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/METADATA",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/RECORD",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/REQUESTED",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/WHEEL",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/direct_url.json",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/entry_points.txt",
+    "Lib/site-packages/platformdirs-4.14.4.dist-info/licenses/LICENSE",
+    "Lib/site-packages/platformdirs/__init__.py",
+    "Lib/site-packages/platformdirs/__main__.py",
+    "Lib/site-packages/platformdirs/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/__main__.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/_xdg.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/android.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/api.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/ios.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/macos.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/pytest_plugin.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/testing.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/unix.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/version.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/__pycache__/windows.cpython-311.pyc",
+    "Lib/site-packages/platformdirs/_xdg.py",
+    "Lib/site-packages/platformdirs/android.py",
+    "Lib/site-packages/platformdirs/api.py",
+    "Lib/site-packages/platformdirs/ios.py",
+    "Lib/site-packages/platformdirs/macos.py",
+    "Lib/site-packages/platformdirs/py.typed",
+    "Lib/site-packages/platformdirs/pytest_plugin.py",
+    "Lib/site-packages/platformdirs/testing.py",
+    "Lib/site-packages/platformdirs/unix.py",
+    "Lib/site-packages/platformdirs/version.py",
+    "Lib/site-packages/platformdirs/windows.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "f96450689525315e39c7bb5cc17892e5a87165b9d3ed887077704881494eafbd",
+        "size_in_bytes": 5707,
+        "sha256_in_prefix": "f96450689525315e39c7bb5cc17892e5a87165b9d3ed887077704881494eafbd"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "fb0e716b239f1cc2ac22f74c1bbb040e1e2ea520a228cd8a3d66990cfe4521dd",
+        "size_in_bytes": 2383,
+        "sha256_in_prefix": "fb0e716b239f1cc2ac22f74c1bbb040e1e2ea520a228cd8a3d66990cfe4521dd"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0cbe0a19d2aa79090ea19c48bedb45bdcf06b62557dbec86a0ee80373cd22894",
+        "size_in_bytes": 102,
+        "sha256_in_prefix": "0cbe0a19d2aa79090ea19c48bedb45bdcf06b62557dbec86a0ee80373cd22894"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "f0cdfdd23e07a4ae6c2b825603300890a78beb670e83e20a058f29bbabaaea65",
+        "size_in_bytes": 53,
+        "sha256_in_prefix": "f0cdfdd23e07a4ae6c2b825603300890a78beb670e83e20a058f29bbabaaea65"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs-4.14.4.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+        "size_in_bytes": 1089,
+        "sha256_in_prefix": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4d365af6e9ed004a91b9c489aa06d986d9bf1ced0f56487d140a32bfcb578ea0",
+        "size_in_bytes": 46177,
+        "sha256_in_prefix": "4d365af6e9ed004a91b9c489aa06d986d9bf1ced0f56487d140a32bfcb578ea0"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "539925d3668393093dfc43b779a021506d1fa0ed888ba269a2b90de435c086e8",
+        "size_in_bytes": 2038,
+        "sha256_in_prefix": "539925d3668393093dfc43b779a021506d1fa0ed888ba269a2b90de435c086e8"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "270186c8197c5c0b48fb66354a064505acc61f5581adafe94865c00c6adbbdd1",
+        "size_in_bytes": 36643,
+        "sha256_in_prefix": "270186c8197c5c0b48fb66354a064505acc61f5581adafe94865c00c6adbbdd1"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "75f749c493cee8598691ca88ca5c1665a547c1ff107a77e9021c50fbdd1e6a67",
+        "size_in_bytes": 2914,
+        "sha256_in_prefix": "75f749c493cee8598691ca88ca5c1665a547c1ff107a77e9021c50fbdd1e6a67"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/_xdg.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "aac458ea629785f4aee2e090ea829647cc2140457c6a8c21c84325a2ddf407d6",
+        "size_in_bytes": 15923,
+        "sha256_in_prefix": "aac458ea629785f4aee2e090ea829647cc2140457c6a8c21c84325a2ddf407d6"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/android.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c64976387a2aaf76bc5ff7b90edc27b77bf8267a406ffe39076cfb0a374ed962",
+        "size_in_bytes": 15148,
+        "sha256_in_prefix": "c64976387a2aaf76bc5ff7b90edc27b77bf8267a406ffe39076cfb0a374ed962"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/api.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "80f0773f9d36bf14a4f59c2a88eb1104507c6de516fd90434f72bb39e1e1a0c8",
+        "size_in_bytes": 44552,
+        "sha256_in_prefix": "80f0773f9d36bf14a4f59c2a88eb1104507c6de516fd90434f72bb39e1e1a0c8"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/ios.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "86dc2454d9c43cada9fb90589cdf2247a4ff576473fd66530c5d2de700ad6888",
+        "size_in_bytes": 9212,
+        "sha256_in_prefix": "86dc2454d9c43cada9fb90589cdf2247a4ff576473fd66530c5d2de700ad6888"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/macos.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f5cba349b2539f5099323a7c645058d866aaacc76aa4567022930d98ae934cd",
+        "size_in_bytes": 16334,
+        "sha256_in_prefix": "5f5cba349b2539f5099323a7c645058d866aaacc76aa4567022930d98ae934cd"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/pytest_plugin.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e1dc2530860e5fbbeb8dbc44f454a907d48c35a1bedec58532a0cf70fa3b6d4d",
+        "size_in_bytes": 1266,
+        "sha256_in_prefix": "e1dc2530860e5fbbeb8dbc44f454a907d48c35a1bedec58532a0cf70fa3b6d4d"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/testing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ee6b68f66ec83bd9a2bb3abd79f6dd9b469b5cf0ac1d95ea6ad355769e53f065",
+        "size_in_bytes": 5139,
+        "sha256_in_prefix": "ee6b68f66ec83bd9a2bb3abd79f6dd9b469b5cf0ac1d95ea6ad355769e53f065"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/unix.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0fad8c729b81c0e1d665b4b5c856cb07284cb3b0f20a4f10a19853b5cb8d6f85",
+        "size_in_bytes": 31549,
+        "sha256_in_prefix": "0fad8c729b81c0e1d665b4b5c856cb07284cb3b0f20a4f10a19853b5cb8d6f85"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "78b17a11fc063c849e5872645087d46f7e5b5754f2d143a962da50ee391d3816",
+        "size_in_bytes": 661,
+        "sha256_in_prefix": "78b17a11fc063c849e5872645087d46f7e5b5754f2d143a962da50ee391d3816"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/__pycache__/windows.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "11ca4914d03334b1ab7d984b556fd00f88217212ac2263dbc229104e1f775123",
+        "size_in_bytes": 23908,
+        "sha256_in_prefix": "11ca4914d03334b1ab7d984b556fd00f88217212ac2263dbc229104e1f775123"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/_xdg.py",
+        "path_type": "hardlink",
+        "sha256": "a7a9d773dd0c12c76359ecc2b24a698ff4f1e1d00227ac4690d1db1dd69a8914",
+        "size_in_bytes": 9094,
+        "sha256_in_prefix": "a7a9d773dd0c12c76359ecc2b24a698ff4f1e1d00227ac4690d1db1dd69a8914"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/android.py",
+        "path_type": "hardlink",
+        "sha256": "35417459ef5c7e3a07a5284ed8272c0f237e698b10d71fa9d503b059103da169",
+        "size_in_bytes": 10294,
+        "sha256_in_prefix": "35417459ef5c7e3a07a5284ed8272c0f237e698b10d71fa9d503b059103da169"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/api.py",
+        "path_type": "hardlink",
+        "sha256": "38ecff391527ac2cbfdfcec3a399ad18472d4add51daa3695ff40d730490e1ad",
+        "size_in_bytes": 28546,
+        "sha256_in_prefix": "38ecff391527ac2cbfdfcec3a399ad18472d4add51daa3695ff40d730490e1ad"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/ios.py",
+        "path_type": "hardlink",
+        "sha256": "9ad2eb2ab20f7029ae19788765341a02adcc67f783ddb0ef489f9524ac6e27fa",
+        "size_in_bytes": 6071,
+        "sha256_in_prefix": "9ad2eb2ab20f7029ae19788765341a02adcc67f783ddb0ef489f9524ac6e27fa"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/macos.py",
+        "path_type": "hardlink",
+        "sha256": "2762c783c6f0151de3f7d119fb64c9ef2f50646cd646ac39cc069fd5e6416ad3",
+        "size_in_bytes": 10435,
+        "sha256_in_prefix": "2762c783c6f0151de3f7d119fb64c9ef2f50646cd646ac39cc069fd5e6416ad3"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/pytest_plugin.py",
+        "path_type": "hardlink",
+        "sha256": "909672c61917b3284cc0c4369a3a8d284049782c3fb26ecbe058bb2a42c68e2c",
+        "size_in_bytes": 812,
+        "sha256_in_prefix": "909672c61917b3284cc0c4369a3a8d284049782c3fb26ecbe058bb2a42c68e2c"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/testing.py",
+        "path_type": "hardlink",
+        "sha256": "77ca5eb007bba577747b042da8efc2c013429197aaec16bf27922f7dfac947b0",
+        "size_in_bytes": 2902,
+        "sha256_in_prefix": "77ca5eb007bba577747b042da8efc2c013429197aaec16bf27922f7dfac947b0"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/unix.py",
+        "path_type": "hardlink",
+        "sha256": "e0161b7b31ab8cc05675e59d7a88c2288a8d29846dd7f53df1a59f6a0ac9d27c",
+        "size_in_bytes": 20814,
+        "sha256_in_prefix": "e0161b7b31ab8cc05675e59d7a88c2288a8d29846dd7f53df1a59f6a0ac9d27c"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/version.py",
+        "path_type": "hardlink",
+        "sha256": "ed2bdea0aee51603792b26d7105252d6677744e90a02d2ec8c1130657699dd38",
+        "size_in_bytes": 546,
+        "sha256_in_prefix": "ed2bdea0aee51603792b26d7105252d6677744e90a02d2ec8c1130657699dd38"
+      },
+      {
+        "_path": "Lib/site-packages/platformdirs/windows.py",
+        "path_type": "hardlink",
+        "sha256": "faa68212dba24d4189c4d08fb41aeac30b7c6a2ab5119239d4f6bdfd5f913142",
+        "size_in_bytes": 16848,
+        "sha256_in_prefix": "faa68212dba24d4189c4d08fb41aeac30b7c6a2ab5119239d4f6bdfd5f913142"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\platformdirs-4.14.4-py311haa95532_0",
+    "type": 1
+  }
+}

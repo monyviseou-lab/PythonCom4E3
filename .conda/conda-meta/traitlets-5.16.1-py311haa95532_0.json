@@ -1,0 +1,481 @@
+{
+  "name": "traitlets",
+  "version": "5.16.1",
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "traitlets-5.16.1-py311haa95532_0.conda",
+  "md5": "1c491ab61feb0377ddf3c18ab1873348",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/traitlets-5.16.1-py311haa95532_0.conda",
+  "sha256": "025896839a7133caf00406c6d4d08f65e62c383d004930a03c4cb2a5a07d3152",
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1793012950000,
+  "size": 220429,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\traitlets-5.16.1-py311haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\traitlets-5.16.1-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/traitlets-5.16.1.dist-info/INSTALLER",
+    "Lib/site-packages/traitlets-5.16.1.dist-info/METADATA",
+    "Lib/site-packages/traitlets-5.16.1.dist-info/RECORD",
+    "Lib/site-packages/traitlets-5.16.1.dist-info/REQUESTED",
+    "Lib/site-packages/traitlets-5.16.1.dist-info/WHEEL",
+    "Lib/site-packages/traitlets-5.16.1.dist-info/direct_url.json",
+    "Lib/site-packages/traitlets-5.16.1.dist-info/licenses/LICENSE",
+    "Lib/site-packages/traitlets/__init__.py",
+    "Lib/site-packages/traitlets/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/traitlets/__pycache__/_version.cpython-311.pyc",
+    "Lib/site-packages/traitlets/__pycache__/log.cpython-311.pyc",
+    "Lib/site-packages/traitlets/__pycache__/traitlets.cpython-311.pyc",
+    "Lib/site-packages/traitlets/_version.py",
+    "Lib/site-packages/traitlets/config/__init__.py",
+    "Lib/site-packages/traitlets/config/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/__pycache__/application.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/__pycache__/argcomplete_config.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/__pycache__/configurable.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/__pycache__/loader.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/__pycache__/manager.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/__pycache__/sphinxdoc.cpython-311.pyc",
+    "Lib/site-packages/traitlets/config/application.py",
+    "Lib/site-packages/traitlets/config/argcomplete_config.py",
+    "Lib/site-packages/traitlets/config/configurable.py",
+    "Lib/site-packages/traitlets/config/loader.py",
+    "Lib/site-packages/traitlets/config/manager.py",
+    "Lib/site-packages/traitlets/config/sphinxdoc.py",
+    "Lib/site-packages/traitlets/log.py",
+    "Lib/site-packages/traitlets/py.typed",
+    "Lib/site-packages/traitlets/tests/__init__.py",
+    "Lib/site-packages/traitlets/tests/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/traitlets/tests/__pycache__/test_traitlets.cpython-311.pyc",
+    "Lib/site-packages/traitlets/tests/__pycache__/utils.cpython-311.pyc",
+    "Lib/site-packages/traitlets/tests/test_traitlets.py",
+    "Lib/site-packages/traitlets/tests/utils.py",
+    "Lib/site-packages/traitlets/traitlets.py",
+    "Lib/site-packages/traitlets/utils/__init__.py",
+    "Lib/site-packages/traitlets/utils/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/bunch.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/decorators.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/descriptions.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/getargspec.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/importstring.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/nested_update.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/sentinel.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/text.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/__pycache__/warnings.cpython-311.pyc",
+    "Lib/site-packages/traitlets/utils/bunch.py",
+    "Lib/site-packages/traitlets/utils/decorators.py",
+    "Lib/site-packages/traitlets/utils/descriptions.py",
+    "Lib/site-packages/traitlets/utils/getargspec.py",
+    "Lib/site-packages/traitlets/utils/importstring.py",
+    "Lib/site-packages/traitlets/utils/nested_update.py",
+    "Lib/site-packages/traitlets/utils/sentinel.py",
+    "Lib/site-packages/traitlets/utils/text.py",
+    "Lib/site-packages/traitlets/utils/warnings.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e42b503240c058625ffb30c390818d72933117840cb25060614cb24f0be9e587",
+        "size_in_bytes": 10832,
+        "sha256_in_prefix": "e42b503240c058625ffb30c390818d72933117840cb25060614cb24f0be9e587"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "3f659e7923ada5475df96fa5e0ba66ed4b7d95e27a93b663be15703c813f1417",
+        "size_in_bytes": 4068,
+        "sha256_in_prefix": "3f659e7923ada5475df96fa5e0ba66ed4b7d95e27a93b663be15703c813f1417"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "8c8591ecfb8023f41d4b632abc3973f69d1ac6674e5ac28bc6883c0756b1f9e5",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "8c8591ecfb8023f41d4b632abc3973f69d1ac6674e5ac28bc6883c0756b1f9e5"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets-5.16.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "2f51727d9063b54856773cb51388bdb79f2936ee4a1b692ef553d8c4201311ab",
+        "size_in_bytes": 1536,
+        "sha256_in_prefix": "2f51727d9063b54856773cb51388bdb79f2936ee4a1b692ef553d8c4201311ab"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1fa4d4fb3906b3f4e4efcf6c201490482b85cde918d89d19c1133c4fe5eaf7e2",
+        "size_in_bytes": 968,
+        "sha256_in_prefix": "1fa4d4fb3906b3f4e4efcf6c201490482b85cde918d89d19c1133c4fe5eaf7e2"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dd8e5538019426978b0bca18498ec3f6ef6ce4ff097ffe0235f1782e51fe3017",
+        "size_in_bytes": 1740,
+        "sha256_in_prefix": "dd8e5538019426978b0bca18498ec3f6ef6ce4ff097ffe0235f1782e51fe3017"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/__pycache__/_version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5ba7333ecf16acb797a5d395341ecb5cb345b115449c7ff5d6575519aa7fda8a",
+        "size_in_bytes": 1005,
+        "sha256_in_prefix": "5ba7333ecf16acb797a5d395341ecb5cb345b115449c7ff5d6575519aa7fda8a"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/__pycache__/log.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fa5860a81970d90735ddd0b8be0e2d485e8f189c8330cb75b6ada9bd1dec5f04",
+        "size_in_bytes": 1201,
+        "sha256_in_prefix": "fa5860a81970d90735ddd0b8be0e2d485e8f189c8330cb75b6ada9bd1dec5f04"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/__pycache__/traitlets.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "640e969de0eda269c1aa2471ff56a10232490633bf492f74ce619720ca1bc478",
+        "size_in_bytes": 197643,
+        "sha256_in_prefix": "640e969de0eda269c1aa2471ff56a10232490633bf492f74ce619720ca1bc478"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/_version.py",
+        "path_type": "hardlink",
+        "sha256": "67f9c9034e3d1c4b9acb90cda42eaf622a88eab6b2faeeaabe64ef8676891afe",
+        "size_in_bytes": 534,
+        "sha256_in_prefix": "67f9c9034e3d1c4b9acb90cda42eaf622a88eab6b2faeeaabe64ef8676891afe"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d5aec9ce0632d13506db22ca1dd16ff209426cf33cd592ca4070a19bb5fd1d60",
+        "size_in_bytes": 477,
+        "sha256_in_prefix": "d5aec9ce0632d13506db22ca1dd16ff209426cf33cd592ca4070a19bb5fd1d60"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "34f15e5fe8d889b92bc94db4b04591d4f4ce978effbad39eeb3b667fb84c299d",
+        "size_in_bytes": 538,
+        "sha256_in_prefix": "34f15e5fe8d889b92bc94db4b04591d4f4ce978effbad39eeb3b667fb84c299d"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/application.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "82c09d57a91b09ed456fd5533f2c3f2ea1eb5748345f388033bf528a129579a7",
+        "size_in_bytes": 54739,
+        "sha256_in_prefix": "82c09d57a91b09ed456fd5533f2c3f2ea1eb5748345f388033bf528a129579a7"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/argcomplete_config.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7d47073536210c5cbffe9489d73133dab1e560844bfea13ecf6b32a15f366310",
+        "size_in_bytes": 11701,
+        "sha256_in_prefix": "7d47073536210c5cbffe9489d73133dab1e560844bfea13ecf6b32a15f366310"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/configurable.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b90823d28252a5445dcadd28826a122c348e4cdcd65d52afa9f9c9ea5c99d4c2",
+        "size_in_bytes": 28106,
+        "sha256_in_prefix": "b90823d28252a5445dcadd28826a122c348e4cdcd65d52afa9f9c9ea5c99d4c2"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/loader.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6f843cf511e4a51028abe8e9046fd81bfccd0116ff1daf9254a7426fd6c112cf",
+        "size_in_bytes": 57941,
+        "sha256_in_prefix": "6f843cf511e4a51028abe8e9046fd81bfccd0116ff1daf9254a7426fd6c112cf"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/manager.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "69429ee086cb57c15994c0583ddc2666f608bbc1720a703b482cfa7bf8cc0ee2",
+        "size_in_bytes": 4609,
+        "sha256_in_prefix": "69429ee086cb57c15994c0583ddc2666f608bbc1720a703b482cfa7bf8cc0ee2"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/__pycache__/sphinxdoc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e5051faabdb0e8184295780b7add0d89ec5d98d2fca2490f09725e0146b1ad75",
+        "size_in_bytes": 8246,
+        "sha256_in_prefix": "e5051faabdb0e8184295780b7add0d89ec5d98d2fca2490f09725e0146b1ad75"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/application.py",
+        "path_type": "hardlink",
+        "sha256": "8ec65c79f468bf419691e1d605482dedaef7470673a2b65e143f71b2592cc6b3",
+        "size_in_bytes": 42967,
+        "sha256_in_prefix": "8ec65c79f468bf419691e1d605482dedaef7470673a2b65e143f71b2592cc6b3"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/argcomplete_config.py",
+        "path_type": "hardlink",
+        "sha256": "c96374358cd80f10ecf302928aebf3dbb6e71ab66b2c94117a8ed88ba9b1384c",
+        "size_in_bytes": 10288,
+        "sha256_in_prefix": "c96374358cd80f10ecf302928aebf3dbb6e71ab66b2c94117a8ed88ba9b1384c"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/configurable.py",
+        "path_type": "hardlink",
+        "sha256": "34b9de696addc49ae679ba726cc7b084d2dcc4dc2a2ef3b66c849a6d1ef1e424",
+        "size_in_bytes": 22427,
+        "sha256_in_prefix": "34b9de696addc49ae679ba726cc7b084d2dcc4dc2a2ef3b66c849a6d1ef1e424"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/loader.py",
+        "path_type": "hardlink",
+        "sha256": "f1d0711256f22973da8c69431df644fe2a73063265eb2c81aebc60c591cfad27",
+        "size_in_bytes": 40121,
+        "sha256_in_prefix": "f1d0711256f22973da8c69431df644fe2a73063265eb2c81aebc60c591cfad27"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/manager.py",
+        "path_type": "hardlink",
+        "sha256": "3ff2eae242952304604ed556a991c725b1e50f73682d8552395f1ca0eee8ca69",
+        "size_in_bytes": 2470,
+        "sha256_in_prefix": "3ff2eae242952304604ed556a991c725b1e50f73682d8552395f1ca0eee8ca69"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/config/sphinxdoc.py",
+        "path_type": "hardlink",
+        "sha256": "bc998138b486455bbbb82a79c8310bd136af029899ffdaadef679fe28c1d3229",
+        "size_in_bytes": 5251,
+        "sha256_in_prefix": "bc998138b486455bbbb82a79c8310bd136af029899ffdaadef679fe28c1d3229"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/log.py",
+        "path_type": "hardlink",
+        "sha256": "a988d6441b0a94807c7997386a9bc629dcab3652c8dd22685c0ee78e43d6bc2a",
+        "size_in_bytes": 830,
+        "sha256_in_prefix": "a988d6441b0a94807c7997386a9bc629dcab3652c8dd22685c0ee78e43d6bc2a"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d7b5f26f35ddabdf45bf5fd70952f4feb884bf9ce0fbd0bf64ffad858d55ba82",
+        "size_in_bytes": 154,
+        "sha256_in_prefix": "d7b5f26f35ddabdf45bf5fd70952f4feb884bf9ce0fbd0bf64ffad858d55ba82"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/tests/__pycache__/test_traitlets.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8aa374cebc3d2116b83e879277a84b146d3360a222cb3e2fd327dc72169417b7",
+        "size_in_bytes": 4149,
+        "sha256_in_prefix": "8aa374cebc3d2116b83e879277a84b146d3360a222cb3e2fd327dc72169417b7"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/tests/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5752edd72aa46cdb3016a5c01a966c22e8b20c0d356542935bb378d32baf4a9e",
+        "size_in_bytes": 2490,
+        "sha256_in_prefix": "5752edd72aa46cdb3016a5c01a966c22e8b20c0d356542935bb378d32baf4a9e"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/tests/test_traitlets.py",
+        "path_type": "hardlink",
+        "sha256": "9e03655586ceac017e0ab36ab35c99009b5f7919b8427e593806836b473c7a97",
+        "size_in_bytes": 2284,
+        "sha256_in_prefix": "9e03655586ceac017e0ab36ab35c99009b5f7919b8427e593806836b473c7a97"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/tests/utils.py",
+        "path_type": "hardlink",
+        "sha256": "9e497c98dc3e3bdae152561d30dbb711ad37d85c224e7036d36496ac4cf40687",
+        "size_in_bytes": 1408,
+        "sha256_in_prefix": "9e497c98dc3e3bdae152561d30dbb711ad37d85c224e7036d36496ac4cf40687"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/traitlets.py",
+        "path_type": "hardlink",
+        "sha256": "57ac69a338f896cfad90fdfc74e43e9c09bc831c4647bb5f3f430cb059fa8dfc",
+        "size_in_bytes": 153897,
+        "sha256_in_prefix": "57ac69a338f896cfad90fdfc74e43e9c09bc831c4647bb5f3f430cb059fa8dfc"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f3e37f997bc58767b752876622f4e19a2e3008e247ada6c97a3f65a88a4b4ab0",
+        "size_in_bytes": 3153,
+        "sha256_in_prefix": "f3e37f997bc58767b752876622f4e19a2e3008e247ada6c97a3f65a88a4b4ab0"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bbdd1072f64cbea4f9b86d2fec76c22b2ba96a501fc7cb5a90f93d524639b44e",
+        "size_in_bytes": 4090,
+        "sha256_in_prefix": "bbdd1072f64cbea4f9b86d2fec76c22b2ba96a501fc7cb5a90f93d524639b44e"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/bunch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e7e1e6eda2c4f23e16a4e040225cddef896f25e17db2af3f5b819508ab61c8f3",
+        "size_in_bytes": 1853,
+        "sha256_in_prefix": "e7e1e6eda2c4f23e16a4e040225cddef896f25e17db2af3f5b819508ab61c8f3"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/decorators.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c3a7a71ac83143a823d2a7234cc2677b0c6cff7fc3729c143c3162bc847ce791",
+        "size_in_bytes": 3713,
+        "sha256_in_prefix": "c3a7a71ac83143a823d2a7234cc2677b0c6cff7fc3729c143c3162bc847ce791"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/descriptions.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4fa1365c50d5d7555a6e7d140892b14921567dfbbe994d3c05a13d00463dcefd",
+        "size_in_bytes": 6778,
+        "sha256_in_prefix": "4fa1365c50d5d7555a6e7d140892b14921567dfbbe994d3c05a13d00463dcefd"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/getargspec.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "17ddad4faf782f544152c5a37dc8f4b88218535114f17d551c35fb094d129404",
+        "size_in_bytes": 2663,
+        "sha256_in_prefix": "17ddad4faf782f544152c5a37dc8f4b88218535114f17d551c35fb094d129404"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/importstring.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7d5a74346a2f7a9218c6473c6deae631d8ba3a311592d531b2565b66f0b44fb9",
+        "size_in_bytes": 1920,
+        "sha256_in_prefix": "7d5a74346a2f7a9218c6473c6deae631d8ba3a311592d531b2565b66f0b44fb9"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/nested_update.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f39fafa8775adabbfed46e39db2821dc3c3091b8e74103033e2610ff73a67f13",
+        "size_in_bytes": 1506,
+        "sha256_in_prefix": "f39fafa8775adabbfed46e39db2821dc3c3091b8e74103033e2610ff73a67f13"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/sentinel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b3f95506cc9fcb79ad5f9996e884ada9de7e3e8954bec542ea5b60fb1ce81e1f",
+        "size_in_bytes": 1501,
+        "sha256_in_prefix": "b3f95506cc9fcb79ad5f9996e884ada9de7e3e8954bec542ea5b60fb1ce81e1f"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/text.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "665008aaec1fc183dc866c993ffe6785fde402880964a3211f8abd9fbe8523c0",
+        "size_in_bytes": 2499,
+        "sha256_in_prefix": "665008aaec1fc183dc866c993ffe6785fde402880964a3211f8abd9fbe8523c0"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/__pycache__/warnings.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "927db7d9806950afb58109e5225e2c2cd7d91c3814c81dfd0dfd6b25c49181ed",
+        "size_in_bytes": 3163,
+        "sha256_in_prefix": "927db7d9806950afb58109e5225e2c2cd7d91c3814c81dfd0dfd6b25c49181ed"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/bunch.py",
+        "path_type": "hardlink",
+        "sha256": "67a480f0e6e2b4725866b3b38a3019d53fb3e9e2f828679a800e4ef5b855d530",
+        "size_in_bytes": 758,
+        "sha256_in_prefix": "67a480f0e6e2b4725866b3b38a3019d53fb3e9e2f828679a800e4ef5b855d530"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/decorators.py",
+        "path_type": "hardlink",
+        "sha256": "8231e3283b2d53e9b52449c2a80bd7191006ffbc26742a265b630fb40900872e",
+        "size_in_bytes": 3079,
+        "sha256_in_prefix": "8231e3283b2d53e9b52449c2a80bd7191006ffbc26742a265b630fb40900872e"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/descriptions.py",
+        "path_type": "hardlink",
+        "sha256": "4bbd35cc12c00d57a159488205bc37ea86622bf27674462397ec3cdcf8ab9bcc",
+        "size_in_bytes": 5569,
+        "sha256_in_prefix": "4bbd35cc12c00d57a159488205bc37ea86622bf27674462397ec3cdcf8ab9bcc"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/getargspec.py",
+        "path_type": "hardlink",
+        "sha256": "b6bc0e02ca707751b94a813efed05b98750c1a6682517d85c6fdaf541087b926",
+        "size_in_bytes": 1620,
+        "sha256_in_prefix": "b6bc0e02ca707751b94a813efed05b98750c1a6682517d85c6fdaf541087b926"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/importstring.py",
+        "path_type": "hardlink",
+        "sha256": "91620951ce7f589fb51af6197c1e9ec10ccc59adda1feac9a8cfe84423757a25",
+        "size_in_bytes": 1347,
+        "sha256_in_prefix": "91620951ce7f589fb51af6197c1e9ec10ccc59adda1feac9a8cfe84423757a25"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/nested_update.py",
+        "path_type": "hardlink",
+        "sha256": "9567f8aebfbf84221500f7253d53d04d3c5640bf25d56838889d481395dcc4ac",
+        "size_in_bytes": 1108,
+        "sha256_in_prefix": "9567f8aebfbf84221500f7253d53d04d3c5640bf25d56838889d481395dcc4ac"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/sentinel.py",
+        "path_type": "hardlink",
+        "sha256": "6f7d5fe73eaca1a65696b76ad824503ceb7fd63df5af632c45fe8674ed96a40a",
+        "size_in_bytes": 642,
+        "sha256_in_prefix": "6f7d5fe73eaca1a65696b76ad824503ceb7fd63df5af632c45fe8674ed96a40a"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/text.py",
+        "path_type": "hardlink",
+        "sha256": "7b155208f7f9421d4aef2445e46fefec208924e7052cf17d9c7e16791236a83d",
+        "size_in_bytes": 1614,
+        "sha256_in_prefix": "7b155208f7f9421d4aef2445e46fefec208924e7052cf17d9c7e16791236a83d"
+      },
+      {
+        "_path": "Lib/site-packages/traitlets/utils/warnings.py",
+        "path_type": "hardlink",
+        "sha256": "70ecf267dfa32855b673ed9fac67ef516ae3693e6fb6b836fc2c1a7b2a1760b6",
+        "size_in_bytes": 1989,
+        "sha256_in_prefix": "70ecf267dfa32855b673ed9fac67ef516ae3693e6fb6b836fc2c1a7b2a1760b6"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\traitlets-5.16.1-py311haa95532_0",
+    "type": 1
+  }
+}

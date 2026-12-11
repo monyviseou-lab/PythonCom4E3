@@ -1,0 +1,32 @@
+{
+  "name": "typing-extensions",
+  "version": "4.16.0",
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "typing-extensions-4.16.0-py311haa95532_0.conda",
+  "md5": "61d79f19de59873671506dfae20a4780",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/typing-extensions-4.16.0-py311haa95532_0.conda",
+  "sha256": "d85daf8965a58b242eb86c8c31d8181b0fecf761e8968f05ffc7c5bc187ba4c1",
+  "depends": [
+    "python >=3.11,<3.12.0a0",
+    "typing_extensions 4.16.0 py311haa95532_0"
+  ],
+  "constrains": [],
+  "license": "PSF-2.0",
+  "timestamp": 1784101126000,
+  "size": 9354,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\typing-extensions-4.16.0-py311haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\typing-extensions-4.16.0-py311haa95532_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\typing-extensions-4.16.0-py311haa95532_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,906 @@
+{
+  "name": "ipykernel",
+  "version": "7.3.0",
+  "build": "py311h4442805_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "ipykernel-7.3.0-py311h4442805_0.conda",
+  "md5": "e5d8293f37655f0c3aeb6ab697351535",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/ipykernel-7.3.0-py311h4442805_0.conda",
+  "sha256": "2a0022f28f6ddd74b2ad0a270becc34d3b6f0389c8df1e7c537e85fd80dd8754",
+  "depends": [
+    "comm >=0.1.1",
+    "debugpy >=1.6.5",
+    "ipython >=7.23.1",
+    "jupyter_client >=8.9.0",
+    "jupyter_core >=5.1,!=6.0.*",
+    "matplotlib-inline >=0.1",
+    "nest-asyncio2 >=1.7.0",
+    "packaging >=22",
+    "psutil >=5.7",
+    "python >=3.11,<3.12.0a0",
+    "pyzmq >=25",
+    "tornado >=6.4.1",
+    "traitlets >=5.4.0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1785763855000,
+  "size": 268506,
+  "requested_spec": "ipykernel",
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\ipykernel-7.3.0-py311h4442805_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\ipykernel-7.3.0-py311h4442805_0",
+  "files": [
+    "Lib/site-packages/__pycache__/ipykernel_launcher.cpython-311.pyc",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/INSTALLER",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/METADATA",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/RECORD",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/REQUESTED",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/WHEEL",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/direct_url.json",
+    "Lib/site-packages/ipykernel-7.3.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/ipykernel/__init__.py",
+    "Lib/site-packages/ipykernel/__main__.py",
+    "Lib/site-packages/ipykernel/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/__main__.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/_eventloop_macos.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/_version.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/compiler.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/connect.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/control.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/debugger.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/displayhook.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/embed.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/eventloops.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/heartbeat.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/iostream.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/ipkernel.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/jsonutil.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/kernelapp.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/kernelbase.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/kernelspec.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/log.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/parentpoller.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/shellchannel.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/socket_pair.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/subshell.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/subshell_manager.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/thread.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/trio_runner.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/utils.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/__pycache__/zmqshell.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/_eventloop_macos.py",
+    "Lib/site-packages/ipykernel/_version.py",
+    "Lib/site-packages/ipykernel/comm/__init__.py",
+    "Lib/site-packages/ipykernel/comm/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/comm/__pycache__/comm.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/comm/__pycache__/manager.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/comm/comm.py",
+    "Lib/site-packages/ipykernel/comm/manager.py",
+    "Lib/site-packages/ipykernel/compiler.py",
+    "Lib/site-packages/ipykernel/connect.py",
+    "Lib/site-packages/ipykernel/control.py",
+    "Lib/site-packages/ipykernel/debugger.py",
+    "Lib/site-packages/ipykernel/displayhook.py",
+    "Lib/site-packages/ipykernel/embed.py",
+    "Lib/site-packages/ipykernel/eventloops.py",
+    "Lib/site-packages/ipykernel/gui/__init__.py",
+    "Lib/site-packages/ipykernel/gui/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/gui/__pycache__/gtk3embed.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/gui/__pycache__/gtkembed.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/gui/gtk3embed.py",
+    "Lib/site-packages/ipykernel/gui/gtkembed.py",
+    "Lib/site-packages/ipykernel/heartbeat.py",
+    "Lib/site-packages/ipykernel/inprocess/__init__.py",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/blocking.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/channels.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/client.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/constants.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/ipkernel.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/manager.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/__pycache__/socket.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/inprocess/blocking.py",
+    "Lib/site-packages/ipykernel/inprocess/channels.py",
+    "Lib/site-packages/ipykernel/inprocess/client.py",
+    "Lib/site-packages/ipykernel/inprocess/constants.py",
+    "Lib/site-packages/ipykernel/inprocess/ipkernel.py",
+    "Lib/site-packages/ipykernel/inprocess/manager.py",
+    "Lib/site-packages/ipykernel/inprocess/socket.py",
+    "Lib/site-packages/ipykernel/iostream.py",
+    "Lib/site-packages/ipykernel/ipkernel.py",
+    "Lib/site-packages/ipykernel/jsonutil.py",
+    "Lib/site-packages/ipykernel/kernelapp.py",
+    "Lib/site-packages/ipykernel/kernelbase.py",
+    "Lib/site-packages/ipykernel/kernelspec.py",
+    "Lib/site-packages/ipykernel/log.py",
+    "Lib/site-packages/ipykernel/parentpoller.py",
+    "Lib/site-packages/ipykernel/py.typed",
+    "Lib/site-packages/ipykernel/pylab/__init__.py",
+    "Lib/site-packages/ipykernel/pylab/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/pylab/__pycache__/backend_inline.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/pylab/__pycache__/config.cpython-311.pyc",
+    "Lib/site-packages/ipykernel/pylab/backend_inline.py",
+    "Lib/site-packages/ipykernel/pylab/config.py",
+    "Lib/site-packages/ipykernel/resources/logo-32x32.png",
+    "Lib/site-packages/ipykernel/resources/logo-64x64.png",
+    "Lib/site-packages/ipykernel/resources/logo-svg.svg",
+    "Lib/site-packages/ipykernel/shellchannel.py",
+    "Lib/site-packages/ipykernel/socket_pair.py",
+    "Lib/site-packages/ipykernel/subshell.py",
+    "Lib/site-packages/ipykernel/subshell_manager.py",
+    "Lib/site-packages/ipykernel/thread.py",
+    "Lib/site-packages/ipykernel/trio_runner.py",
+    "Lib/site-packages/ipykernel/utils.py",
+    "Lib/site-packages/ipykernel/zmqshell.py",
+    "Lib/site-packages/ipykernel_launcher.py",
+    "share/jupyter/kernels/python3/kernel.json",
+    "share/jupyter/kernels/python3/logo-32x32.png",
+    "share/jupyter/kernels/python3/logo-64x64.png",
+    "share/jupyter/kernels/python3/logo-svg.svg"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/__pycache__/ipykernel_launcher.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c2cfad609cc22bea9c7fe866993ff76f4f88cd6571af84faf79b9ab831e5a0c3",
+        "size_in_bytes": 801,
+        "sha256_in_prefix": "c2cfad609cc22bea9c7fe866993ff76f4f88cd6571af84faf79b9ab831e5a0c3"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "7da2974ed5ca7339b27832dbeb0fe66f68a831efad0961cd2ecca2b44550704e",
+        "size_in_bytes": 4476,
+        "sha256_in_prefix": "7da2974ed5ca7339b27832dbeb0fe66f68a831efad0961cd2ecca2b44550704e"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2d61fa64576cef3deee7a24c1adbe4005eedb6134d4064a6d4bfbdfc11d5e27c",
+        "size_in_bytes": 7583,
+        "sha256_in_prefix": "2d61fa64576cef3deee7a24c1adbe4005eedb6134d4064a6d4bfbdfc11d5e27c"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "942926c567d0b1273d09f20295879abd37507845f6b683eab9f87d808df91100"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "29a606803b9c1713bea3a528df2b2d7e227672688986f18c87c56abc82470235",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "29a606803b9c1713bea3a528df2b2d7e227672688986f18c87c56abc82470235"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel-7.3.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "36ec29c871f7a382cde301cba47698191cf327c3f95ff5c240065e95dde80bfd",
+        "size_in_bytes": 1533,
+        "sha256_in_prefix": "36ec29c871f7a382cde301cba47698191cf327c3f95ff5c240065e95dde80bfd"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "924f905a9292fd69c26ec96dd61021cf8ee6b868a3b0342a8fbe68c486e29a45",
+        "size_in_bytes": 161,
+        "sha256_in_prefix": "924f905a9292fd69c26ec96dd61021cf8ee6b868a3b0342a8fbe68c486e29a45"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "f470eacf84793e413c387ce020ca7eef185e35a5a5f23ee34ed8ca10e595b9e9",
+        "size_in_bytes": 143,
+        "sha256_in_prefix": "f470eacf84793e413c387ce020ca7eef185e35a5a5f23ee34ed8ca10e595b9e9"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "459a238541f58b4115690ff823faf10e14a8d777c5b91e1403082bd3450d153b",
+        "size_in_bytes": 380,
+        "sha256_in_prefix": "459a238541f58b4115690ff823faf10e14a8d777c5b91e1403082bd3450d153b"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "30cd295729afc9e581c0994b6a02e4933139fe495b865faff2b3568feb102cc8",
+        "size_in_bytes": 388,
+        "sha256_in_prefix": "30cd295729afc9e581c0994b6a02e4933139fe495b865faff2b3568feb102cc8"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/_eventloop_macos.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ebe14e2f8feae9b41fc5cb6135cf1b1e4adbe5b9e639b71bbad9076fba7b6083",
+        "size_in_bytes": 5996,
+        "sha256_in_prefix": "ebe14e2f8feae9b41fc5cb6135cf1b1e4adbe5b9e639b71bbad9076fba7b6083"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/_version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "88a716519cdd059a2dc68556669a19606efb8e67a04b0ca46283c493e72d4cfb",
+        "size_in_bytes": 1087,
+        "sha256_in_prefix": "88a716519cdd059a2dc68556669a19606efb8e67a04b0ca46283c493e72d4cfb"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/compiler.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b10b59e9cd6a9026e88ee34dcd889a9be8bcaff889e9ba8477730af4223bedce",
+        "size_in_bytes": 5227,
+        "sha256_in_prefix": "b10b59e9cd6a9026e88ee34dcd889a9be8bcaff889e9ba8477730af4223bedce"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/connect.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "652913fd221c8b9b6b7cd9b880717c1315ea3c594db10d39888bd66547a36323",
+        "size_in_bytes": 5033,
+        "sha256_in_prefix": "652913fd221c8b9b6b7cd9b880717c1315ea3c594db10d39888bd66547a36323"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/control.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "18cc71eec8b26431d8d201e8b5f0b4c57fd19b2f63986b2eb3580c648dd47363",
+        "size_in_bytes": 910,
+        "sha256_in_prefix": "18cc71eec8b26431d8d201e8b5f0b4c57fd19b2f63986b2eb3580c648dd47363"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/debugger.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c1c12cdeae66031e603102f08de92ce410ad411c7980e170e1ee8fda3c9704bf",
+        "size_in_bytes": 36864,
+        "sha256_in_prefix": "c1c12cdeae66031e603102f08de92ce410ad411c7980e170e1ee8fda3c9704bf"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/displayhook.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a24f8e5f6dcb7d3b53f9cad6b06727a46e1e60dd9581105e892de9f8e72eac53",
+        "size_in_bytes": 9045,
+        "sha256_in_prefix": "a24f8e5f6dcb7d3b53f9cad6b06727a46e1e60dd9581105e892de9f8e72eac53"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/embed.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2f3d552397d026141a8a5982ec676d5d33fdd3bf45d33284a192cfa2b95a30f9",
+        "size_in_bytes": 2081,
+        "sha256_in_prefix": "2f3d552397d026141a8a5982ec676d5d33fdd3bf45d33284a192cfa2b95a30f9"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/eventloops.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3bb1385a3c930029d2e4e47e7ca058ca24c56b8bcd4430280bc7c0625c9f1663",
+        "size_in_bytes": 29076,
+        "sha256_in_prefix": "3bb1385a3c930029d2e4e47e7ca058ca24c56b8bcd4430280bc7c0625c9f1663"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/heartbeat.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0c36413d4b72a0189a9aa0b80eec6030bb0f2e766a28bfde30d536084d51998a",
+        "size_in_bytes": 6420,
+        "sha256_in_prefix": "0c36413d4b72a0189a9aa0b80eec6030bb0f2e766a28bfde30d536084d51998a"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/iostream.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ff5df0e4e9cf2e65bc506711972500a6d0a652c545584257e841f4d6ab74efc8",
+        "size_in_bytes": 39055,
+        "sha256_in_prefix": "ff5df0e4e9cf2e65bc506711972500a6d0a652c545584257e841f4d6ab74efc8"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/ipkernel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "529c0142ba064a728e905e91585c10de96c302ad87bceb2bd8a8d08b9546d117",
+        "size_in_bytes": 31725,
+        "sha256_in_prefix": "529c0142ba064a728e905e91585c10de96c302ad87bceb2bd8a8d08b9546d117"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/jsonutil.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1c6f4629a36ce7957813d816c74cf3bfea69e0c3c87dde7ca713c84acccadef4",
+        "size_in_bytes": 5058,
+        "sha256_in_prefix": "1c6f4629a36ce7957813d816c74cf3bfea69e0c3c87dde7ca713c84acccadef4"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/kernelapp.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4c9e182087d9751765348eba2e8bb533787b6309ee1f9526adbf4abaff864a85",
+        "size_in_bytes": 41028,
+        "sha256_in_prefix": "4c9e182087d9751765348eba2e8bb533787b6309ee1f9526adbf4abaff864a85"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/kernelbase.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2ffc5e4a7f3c36d0083f1aa05d60ef0acf874840b950d0dc8cabd4c890e4a0d3",
+        "size_in_bytes": 68326,
+        "sha256_in_prefix": "2ffc5e4a7f3c36d0083f1aa05d60ef0acf874840b950d0dc8cabd4c890e4a0d3"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/kernelspec.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3d4651690591b8fbc539a7bdb42d1dfef88106748dc05671cd60caa1e7ddc06b",
+        "size_in_bytes": 11476,
+        "sha256_in_prefix": "3d4651690591b8fbc539a7bdb42d1dfef88106748dc05671cd60caa1e7ddc06b"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/log.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1ebe324adf9942b08e93706edabcf5ccecf29f416652040db333b7941d8ac4e0",
+        "size_in_bytes": 1616,
+        "sha256_in_prefix": "1ebe324adf9942b08e93706edabcf5ccecf29f416652040db333b7941d8ac4e0"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/parentpoller.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c8ecfcd01e5786617d04121a34f73ed1324d5cd520699aa4d36c71f08b150fc1",
+        "size_in_bytes": 6604,
+        "sha256_in_prefix": "c8ecfcd01e5786617d04121a34f73ed1324d5cd520699aa4d36c71f08b150fc1"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/shellchannel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bc47d3049e25c3a41f3132c5517fb89013e43464e56ff924d2b3d6e2a05ef91d",
+        "size_in_bytes": 2722,
+        "sha256_in_prefix": "bc47d3049e25c3a41f3132c5517fb89013e43464e56ff924d2b3d6e2a05ef91d"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/socket_pair.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3c2b2e2cd7fc90f244cfeddf7d4160c799e377d70b1b94bb3e5256be90559a85",
+        "size_in_bytes": 3047,
+        "sha256_in_prefix": "3c2b2e2cd7fc90f244cfeddf7d4160c799e377d70b1b94bb3e5256be90559a85"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/subshell.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "14c14dd5748d9b98ddffe894f717165a395f824c84665e4e3c82abdbbc90ce30",
+        "size_in_bytes": 2164,
+        "sha256_in_prefix": "14c14dd5748d9b98ddffe894f717165a395f824c84665e4e3c82abdbbc90ce30"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/subshell_manager.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "90cf86ebe4a2bcfe958d6af2ab047dd0162e8346debaaa6ebb35a0b99d781d24",
+        "size_in_bytes": 14033,
+        "sha256_in_prefix": "90cf86ebe4a2bcfe958d6af2ab047dd0162e8346debaaa6ebb35a0b99d781d24"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/thread.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1305066808262f7e87d0ef4a25186007e1d240ee9b0039ddd60bee192d6be096",
+        "size_in_bytes": 1905,
+        "sha256_in_prefix": "1305066808262f7e87d0ef4a25186007e1d240ee9b0039ddd60bee192d6be096"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/trio_runner.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bcd29b684f4c716368cd97c8b000c6249859fa1a1c9f54197781ff40b028f5d7",
+        "size_in_bytes": 4929,
+        "sha256_in_prefix": "bcd29b684f4c716368cd97c8b000c6249859fa1a1c9f54197781ff40b028f5d7"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f4fbaaa665a57784702ac3dd11daa5d2ac7e4c1638d3e7d13d6245ec80a536a",
+        "size_in_bytes": 4275,
+        "sha256_in_prefix": "5f4fbaaa665a57784702ac3dd11daa5d2ac7e4c1638d3e7d13d6245ec80a536a"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/__pycache__/zmqshell.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1aa8a89b857176316f6f33b68544f09f413592df5f7c36a5561ebc8f7be34f1e",
+        "size_in_bytes": 36556,
+        "sha256_in_prefix": "1aa8a89b857176316f6f33b68544f09f413592df5f7c36a5561ebc8f7be34f1e"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/_eventloop_macos.py",
+        "path_type": "hardlink",
+        "sha256": "ee8c6b140716db03d073760ab661dce2b46d83764c7a5cb5388163650ee3260b",
+        "size_in_bytes": 4550,
+        "sha256_in_prefix": "ee8c6b140716db03d073760ab661dce2b46d83764c7a5cb5388163650ee3260b"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/_version.py",
+        "path_type": "hardlink",
+        "sha256": "e007054c37883ffed1809210dd9bc4fe894087a3b557115c0ca10b5cf6b69a75",
+        "size_in_bytes": 608,
+        "sha256_in_prefix": "e007054c37883ffed1809210dd9bc4fe894087a3b557115c0ca10b5cf6b69a75"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/comm/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "06a9983ab4d133784032fa7bafb50a1f47f05f6590cd1ed86442c1c267298f96",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "06a9983ab4d133784032fa7bafb50a1f47f05f6590cd1ed86442c1c267298f96"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/comm/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6bdc36c3278c2102f8f4acd7962f35e13772ac53cf35d1bc72902be4975f8d37",
+        "size_in_bytes": 296,
+        "sha256_in_prefix": "6bdc36c3278c2102f8f4acd7962f35e13772ac53cf35d1bc72902be4975f8d37"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/comm/__pycache__/comm.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "95420a5ee779ffdfebd615c72e94f46542d764727139f7843b013bf75d5f62c2",
+        "size_in_bytes": 4475,
+        "sha256_in_prefix": "95420a5ee779ffdfebd615c72e94f46542d764727139f7843b013bf75d5f62c2"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/comm/__pycache__/manager.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bb6e3ad4fce8c0066bd96a56867bd82b5608c8867f6c76d60c2133d276be5b6d",
+        "size_in_bytes": 2834,
+        "sha256_in_prefix": "bb6e3ad4fce8c0066bd96a56867bd82b5608c8867f6c76d60c2133d276be5b6d"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/comm/comm.py",
+        "path_type": "hardlink",
+        "sha256": "6985168d40642e243a61076d266bf80098b5c883e6d60ea4c657513325e319cc",
+        "size_in_bytes": 3145,
+        "sha256_in_prefix": "6985168d40642e243a61076d266bf80098b5c883e6d60ea4c657513325e319cc"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/comm/manager.py",
+        "path_type": "hardlink",
+        "sha256": "16326ca6d7bf4dfa7e4236cb7d0293002e2a717576f797208f4eed1295f970e4",
+        "size_in_bytes": 2065,
+        "sha256_in_prefix": "16326ca6d7bf4dfa7e4236cb7d0293002e2a717576f797208f4eed1295f970e4"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/compiler.py",
+        "path_type": "hardlink",
+        "sha256": "6f5a68db9462fc1551c5541ebc6bf43301dbba1d8539629778c01df590007b7c",
+        "size_in_bytes": 2875,
+        "sha256_in_prefix": "6f5a68db9462fc1551c5541ebc6bf43301dbba1d8539629778c01df590007b7c"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/connect.py",
+        "path_type": "hardlink",
+        "sha256": "8022eaefdcb06876fa55ee84546aa06fd85243e5ceee6c7fc702e54302b9abc3",
+        "size_in_bytes": 4104,
+        "sha256_in_prefix": "8022eaefdcb06876fa55ee84546aa06fd85243e5ceee6c7fc702e54302b9abc3"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/control.py",
+        "path_type": "hardlink",
+        "sha256": "5b8cda1f1fb83b32a6f429b052fdfc98b092203f0b3f4981b9b1056a57c9efad",
+        "size_in_bytes": 301,
+        "sha256_in_prefix": "5b8cda1f1fb83b32a6f429b052fdfc98b092203f0b3f4981b9b1056a57c9efad"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/debugger.py",
+        "path_type": "hardlink",
+        "sha256": "532555da439d20594112970abc3365af03827349ca52cafff4fa184de71c6787",
+        "size_in_bytes": 26690,
+        "sha256_in_prefix": "532555da439d20594112970abc3365af03827349ca52cafff4fa184de71c6787"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/displayhook.py",
+        "path_type": "hardlink",
+        "sha256": "1a05982f05358a1f58c615e65698c12d49993c6f017597500aaf5438f35b9c5f",
+        "size_in_bytes": 5571,
+        "sha256_in_prefix": "1a05982f05358a1f58c615e65698c12d49993c6f017597500aaf5438f35b9c5f"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/embed.py",
+        "path_type": "hardlink",
+        "sha256": "0dd1ae88bbe4f8a70d58e52a3a247d1b56215f17f41bee3cd3f59ff639a7b14c",
+        "size_in_bytes": 2129,
+        "sha256_in_prefix": "0dd1ae88bbe4f8a70d58e52a3a247d1b56215f17f41bee3cd3f59ff639a7b14c"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/eventloops.py",
+        "path_type": "hardlink",
+        "sha256": "f18d3e33a344e50b8a569823fe5fba02e8d02c06462d579ffbd66f75921c79bd",
+        "size_in_bytes": 20622,
+        "sha256_in_prefix": "f18d3e33a344e50b8a569823fe5fba02e8d02c06462d579ffbd66f75921c79bd"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/gui/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f076a92d8fd9a1e3c47f0b9b0122f2925de2864a081d941e520acb85d68fd54c",
+        "size_in_bytes": 578,
+        "sha256_in_prefix": "f076a92d8fd9a1e3c47f0b9b0122f2925de2864a081d941e520acb85d68fd54c"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/gui/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2b7abf6222011f4015ab5ad3a3d94bae3e5da05b67bb63381e54d6d790847e78",
+        "size_in_bytes": 386,
+        "sha256_in_prefix": "2b7abf6222011f4015ab5ad3a3d94bae3e5da05b67bb63381e54d6d790847e78"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/gui/__pycache__/gtk3embed.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5a123727bf5fc82a009c44f249ce91c0248337cbaa3e232aa31a13355c2a3f67",
+        "size_in_bytes": 3940,
+        "sha256_in_prefix": "5a123727bf5fc82a009c44f249ce91c0248337cbaa3e232aa31a13355c2a3f67"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/gui/__pycache__/gtkembed.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ec2da0c4f67acffa3043990d48986e43d773f227d280a1f6dd6f7e179cac8568",
+        "size_in_bytes": 3743,
+        "sha256_in_prefix": "ec2da0c4f67acffa3043990d48986e43d773f227d280a1f6dd6f7e179cac8568"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/gui/gtk3embed.py",
+        "path_type": "hardlink",
+        "sha256": "056e87490aa6bb74324c5a69a8f4535839f68f7bd747dff707108c99214404cd",
+        "size_in_bytes": 3432,
+        "sha256_in_prefix": "056e87490aa6bb74324c5a69a8f4535839f68f7bd747dff707108c99214404cd"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/gui/gtkembed.py",
+        "path_type": "hardlink",
+        "sha256": "12297c37882a9d113e00978084a71266076a16fb402f1327edfffa517e6545dd",
+        "size_in_bytes": 3328,
+        "sha256_in_prefix": "12297c37882a9d113e00978084a71266076a16fb402f1327edfffa517e6545dd"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/heartbeat.py",
+        "path_type": "hardlink",
+        "sha256": "cbeaf38efa9d9413a34dc813f4084feec37e550940e9146ce850e0e83dca797e",
+        "size_in_bytes": 5470,
+        "sha256_in_prefix": "cbeaf38efa9d9413a34dc813f4084feec37e550940e9146ce850e0e83dca797e"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "089e947857b6c5fead9170be99882023faacd97ded85ff8627fd820d9c533883",
+        "size_in_bytes": 197,
+        "sha256_in_prefix": "089e947857b6c5fead9170be99882023faacd97ded85ff8627fd820d9c533883"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ea6003425ee761de922a98a3fb3a6a47b50f0ed7d8e1d4266ea1651243b0407e",
+        "size_in_bytes": 472,
+        "sha256_in_prefix": "ea6003425ee761de922a98a3fb3a6a47b50f0ed7d8e1d4266ea1651243b0407e"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/blocking.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "777083be6cc4bf236fd00575ac37fd1b5eec16f7147736d28862d34d27aebad6",
+        "size_in_bytes": 5389,
+        "sha256_in_prefix": "777083be6cc4bf236fd00575ac37fd1b5eec16f7147736d28862d34d27aebad6"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/channels.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "67cfb844e8c8883540def9e0ace1feacce5064c7ecfd2eb7c03ee0cb72acc259",
+        "size_in_bytes": 5002,
+        "sha256_in_prefix": "67cfb844e8c8883540def9e0ace1feacce5064c7ecfd2eb7c03ee0cb72acc259"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/client.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8fc4ccd6d96986780d81ab51e5e3f179be9dc043365b12e182d9ab5660a2b22d",
+        "size_in_bytes": 11497,
+        "sha256_in_prefix": "8fc4ccd6d96986780d81ab51e5e3f179be9dc043365b12e182d9ab5660a2b22d"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/constants.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb1ea337056cdfc365906f5ee5f78f798a1a22303e4041cc2d4fb8b819c5df7e",
+        "size_in_bytes": 228,
+        "sha256_in_prefix": "cb1ea337056cdfc365906f5ee5f78f798a1a22303e4041cc2d4fb8b819c5df7e"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/ipkernel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2069e24ef4c6de44be9c9851662eea0f35675f772777afc4d100a9e3c593c5fc",
+        "size_in_bytes": 10299,
+        "sha256_in_prefix": "2069e24ef4c6de44be9c9851662eea0f35675f772777afc4d100a9e3c593c5fc"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/manager.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1ffd787c97e4366c1cec704d16a16bdc627995274ea456ec8dbf9acc6c87454",
+        "size_in_bytes": 4748,
+        "sha256_in_prefix": "f1ffd787c97e4366c1cec704d16a16bdc627995274ea456ec8dbf9acc6c87454"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/__pycache__/socket.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fc55cbba4994d4e57fa269a93ab9e722143f40a2850683334e543145942e3652",
+        "size_in_bytes": 2115,
+        "sha256_in_prefix": "fc55cbba4994d4e57fa269a93ab9e722143f40a2850683334e543145942e3652"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/blocking.py",
+        "path_type": "hardlink",
+        "sha256": "2b8531dc139e5894ac884eced24449540bd43230dbf19f130ba664a240078cdc",
+        "size_in_bytes": 3660,
+        "sha256_in_prefix": "2b8531dc139e5894ac884eced24449540bd43230dbf19f130ba664a240078cdc"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/channels.py",
+        "path_type": "hardlink",
+        "sha256": "85e86be298f7f68b4c8f6a107b1b39681fb145b485296f28d1bb59458bab0433",
+        "size_in_bytes": 2993,
+        "sha256_in_prefix": "85e86be298f7f68b4c8f6a107b1b39681fb145b485296f28d1bb59458bab0433"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/client.py",
+        "path_type": "hardlink",
+        "sha256": "1bb7486631543c41f068c31641c475266d069b88df32f958d1f15b2c0056df84",
+        "size_in_bytes": 8583,
+        "sha256_in_prefix": "1bb7486631543c41f068c31641c475266d069b88df32f958d1f15b2c0056df84"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/constants.py",
+        "path_type": "hardlink",
+        "sha256": "98792201db674b8a1e54bf5147e573b663eae5c4954331523cfd8faccb92e317",
+        "size_in_bytes": 302,
+        "sha256_in_prefix": "98792201db674b8a1e54bf5147e573b663eae5c4954331523cfd8faccb92e317"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/ipkernel.py",
+        "path_type": "hardlink",
+        "sha256": "37398ffdc3ae2cc61c467dd00de40bf23de1f6c4caeb82f07902216c3501e45b",
+        "size_in_bytes": 7333,
+        "sha256_in_prefix": "37398ffdc3ae2cc61c467dd00de40bf23de1f6c4caeb82f07902216c3501e45b"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/manager.py",
+        "path_type": "hardlink",
+        "sha256": "f81df5cfd0993a4f33789fcc4e954f8aaea63fed20d632bc2ee6d807f593fa7b",
+        "size_in_bytes": 3054,
+        "sha256_in_prefix": "f81df5cfd0993a4f33789fcc4e954f8aaea63fed20d632bc2ee6d807f593fa7b"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/inprocess/socket.py",
+        "path_type": "hardlink",
+        "sha256": "275ef55928ec29f25f837660c42aad9856638ce8274336d91023bc6555ba73b7",
+        "size_in_bytes": 1380,
+        "sha256_in_prefix": "275ef55928ec29f25f837660c42aad9856638ce8274336d91023bc6555ba73b7"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/iostream.py",
+        "path_type": "hardlink",
+        "sha256": "c9c4564c20cce24b8bdde1f738f5dcb2614c463a05a2a77772a47f73761f539d",
+        "size_in_bytes": 29899,
+        "sha256_in_prefix": "c9c4564c20cce24b8bdde1f738f5dcb2614c463a05a2a77772a47f73761f539d"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/ipkernel.py",
+        "path_type": "hardlink",
+        "sha256": "b9637229baf6105c4bec677dc29e359f935fb563d0304854e8d75067a19e31c7",
+        "size_in_bytes": 26233,
+        "sha256_in_prefix": "b9637229baf6105c4bec677dc29e359f935fb563d0304854e8d75067a19e31c7"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/jsonutil.py",
+        "path_type": "hardlink",
+        "sha256": "ab95676c294ba2e7a8102555382059f484978ad728ea114394ab7018d76daae2",
+        "size_in_bytes": 5049,
+        "sha256_in_prefix": "ab95676c294ba2e7a8102555382059f484978ad728ea114394ab7018d76daae2"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/kernelapp.py",
+        "path_type": "hardlink",
+        "sha256": "2742a3f3fa80b06da096d6cf6f0ca2893cc77fd149f9ca548eea065cf1731651",
+        "size_in_bytes": 32274,
+        "sha256_in_prefix": "2742a3f3fa80b06da096d6cf6f0ca2893cc77fd149f9ca548eea065cf1731651"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/kernelbase.py",
+        "path_type": "hardlink",
+        "sha256": "43b934323b338306f328c7d823105ef0efe1d7dcfdc5d52c8ca93a8eef9fa1ef",
+        "size_in_bytes": 57007,
+        "sha256_in_prefix": "43b934323b338306f328c7d823105ef0efe1d7dcfdc5d52c8ca93a8eef9fa1ef"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/kernelspec.py",
+        "path_type": "hardlink",
+        "sha256": "185fd0fc336d9893dd1376c7435dbde45b9548ca9302b09513f9c6f8adf1f18d",
+        "size_in_bytes": 9883,
+        "sha256_in_prefix": "185fd0fc336d9893dd1376c7435dbde45b9548ca9302b09513f9c6f8adf1f18d"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/log.py",
+        "path_type": "hardlink",
+        "sha256": "4042fa608158e2c8a43917665646e487816ed9f3b49349c24114db07a96c6165",
+        "size_in_bytes": 873,
+        "sha256_in_prefix": "4042fa608158e2c8a43917665646e487816ed9f3b49349c24114db07a96c6165"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/parentpoller.py",
+        "path_type": "hardlink",
+        "sha256": "2870f86f9244f66b68a691c86b05a698d4ac5a9f6b16185bfa0bba4c5de4ef2a",
+        "size_in_bytes": 5188,
+        "sha256_in_prefix": "2870f86f9244f66b68a691c86b05a698d4ac5a9f6b16185bfa0bba4c5de4ef2a"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/pylab/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/pylab/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "38dd19c4eed43dbc3be70aa30ead2cdb4360872e3ec44eb08301e7c6d32d6f34",
+        "size_in_bytes": 154,
+        "sha256_in_prefix": "38dd19c4eed43dbc3be70aa30ead2cdb4360872e3ec44eb08301e7c6d32d6f34"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/pylab/__pycache__/backend_inline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e6cd3981cf519e405048a3cde6ce467d2de248d20d5cd0e510bf22b7ea9271ba",
+        "size_in_bytes": 549,
+        "sha256_in_prefix": "e6cd3981cf519e405048a3cde6ce467d2de248d20d5cd0e510bf22b7ea9271ba"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/pylab/__pycache__/config.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "92ca5641879fb3de25a76506a43040d4f16bcb09ad69a411a093fb22ebc2d2d0",
+        "size_in_bytes": 570,
+        "sha256_in_prefix": "92ca5641879fb3de25a76506a43040d4f16bcb09ad69a411a093fb22ebc2d2d0"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/pylab/backend_inline.py",
+        "path_type": "hardlink",
+        "sha256": "8b5a8300d86c22ca75348dd2356c82c1df8e14ff8b6450282bfe937d52fa56ec",
+        "size_in_bytes": 438,
+        "sha256_in_prefix": "8b5a8300d86c22ca75348dd2356c82c1df8e14ff8b6450282bfe937d52fa56ec"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/pylab/config.py",
+        "path_type": "hardlink",
+        "sha256": "7c31cd4e5fd60794a578d49f0bbaaabfbef1f80c9fa7612c98ef4f396de4eba9",
+        "size_in_bytes": 355,
+        "sha256_in_prefix": "7c31cd4e5fd60794a578d49f0bbaaabfbef1f80c9fa7612c98ef4f396de4eba9"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/resources/logo-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "e32b5c282072d717887b60da73178fdd35a65dc3caeacba7a026e5a4255cc997",
+        "size_in_bytes": 1084,
+        "sha256_in_prefix": "e32b5c282072d717887b60da73178fdd35a65dc3caeacba7a026e5a4255cc997"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/resources/logo-64x64.png",
+        "path_type": "hardlink",
+        "sha256": "5c9063b436cedf0567480fe487ece0d1479ea9545f310cba93fa184ccbab290d",
+        "size_in_bytes": 2180,
+        "sha256_in_prefix": "5c9063b436cedf0567480fe487ece0d1479ea9545f310cba93fa184ccbab290d"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/resources/logo-svg.svg",
+        "path_type": "hardlink",
+        "sha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f",
+        "size_in_bytes": 9605,
+        "sha256_in_prefix": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/shellchannel.py",
+        "path_type": "hardlink",
+        "sha256": "956b1faf2315537c7069d977a92a104be2ba7c6dcb3df09ddb5fa8e43b9dfa6f",
+        "size_in_bytes": 1562,
+        "sha256_in_prefix": "956b1faf2315537c7069d977a92a104be2ba7c6dcb3df09ddb5fa8e43b9dfa6f"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/socket_pair.py",
+        "path_type": "hardlink",
+        "sha256": "1ffe6c59f6a1a0d41b5dc384fd9836645e5694feee4e6052df089187dd34995b",
+        "size_in_bytes": 1696,
+        "sha256_in_prefix": "1ffe6c59f6a1a0d41b5dc384fd9836645e5694feee4e6052df089187dd34995b"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/subshell.py",
+        "path_type": "hardlink",
+        "sha256": "d2d6a6f4ac0d989bc2cf37f1ec5b13b35e4def32f030730caed7f70fddee641a",
+        "size_in_bytes": 1023,
+        "sha256_in_prefix": "d2d6a6f4ac0d989bc2cf37f1ec5b13b35e4def32f030730caed7f70fddee641a"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/subshell_manager.py",
+        "path_type": "hardlink",
+        "sha256": "a14d5cbf71d93cba067d60108fa8e8805ff29cbe2b2f278a26b7c80f4f23c7b0",
+        "size_in_bytes": 9160,
+        "sha256_in_prefix": "a14d5cbf71d93cba067d60108fa8e8805ff29cbe2b2f278a26b7c80f4f23c7b0"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/thread.py",
+        "path_type": "hardlink",
+        "sha256": "5f7ce3ece3ce0f8014f1b85d609bdda0aa7e6c015cd79ad62327fabc01045ed5",
+        "size_in_bytes": 785,
+        "sha256_in_prefix": "5f7ce3ece3ce0f8014f1b85d609bdda0aa7e6c015cd79ad62327fabc01045ed5"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/trio_runner.py",
+        "path_type": "hardlink",
+        "sha256": "06bcc2c97bad35eefa094b7be326b0725e4517d7613561896947b09936edd305",
+        "size_in_bytes": 2477,
+        "sha256_in_prefix": "06bcc2c97bad35eefa094b7be326b0725e4517d7613561896947b09936edd305"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/utils.py",
+        "path_type": "hardlink",
+        "sha256": "0669b38d2a0d6197e138ca4504bc42f2f031bfe3fcf184aee82214fd30f09300",
+        "size_in_bytes": 2246,
+        "sha256_in_prefix": "0669b38d2a0d6197e138ca4504bc42f2f031bfe3fcf184aee82214fd30f09300"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel/zmqshell.py",
+        "path_type": "hardlink",
+        "sha256": "f5752391993437a06fd18f87a8f39b21be54db1d94b669ff4cfd59e8f9504318",
+        "size_in_bytes": 29918,
+        "sha256_in_prefix": "f5752391993437a06fd18f87a8f39b21be54db1d94b669ff4cfd59e8f9504318"
+      },
+      {
+        "_path": "Lib/site-packages/ipykernel_launcher.py",
+        "path_type": "hardlink",
+        "sha256": "f9eeb75198c3798367830dcc7fec31fb913244e3341a1b963960f6df7a4985a0",
+        "size_in_bytes": 512,
+        "sha256_in_prefix": "f9eeb75198c3798367830dcc7fec31fb913244e3341a1b963960f6df7a4985a0"
+      },
+      {
+        "_path": "share/jupyter/kernels/python3/kernel.json",
+        "prefix_placeholder": "C:\\\\Users\\\\task_TobpNfcFS32P6_0\\\\croot\\\\ipykernel_1785763795400\\\\_h_env",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "c249caea1f6f031ebe8b603ab37e66fd880049a3d149f19c5b936ae1d722c3b6",
+        "size_in_bytes": 382,
+        "sha256_in_prefix": "0118f2d13edbff86dbb8dc38ac39144c8154e018d553068485cdcde347d55bb4"
+      },
+      {
+        "_path": "share/jupyter/kernels/python3/logo-32x32.png",
+        "path_type": "hardlink",
+        "sha256": "e32b5c282072d717887b60da73178fdd35a65dc3caeacba7a026e5a4255cc997",
+        "size_in_bytes": 1084,
+        "sha256_in_prefix": "e32b5c282072d717887b60da73178fdd35a65dc3caeacba7a026e5a4255cc997"
+      },
+      {
+        "_path": "share/jupyter/kernels/python3/logo-64x64.png",
+        "path_type": "hardlink",
+        "sha256": "5c9063b436cedf0567480fe487ece0d1479ea9545f310cba93fa184ccbab290d",
+        "size_in_bytes": 2180,
+        "sha256_in_prefix": "5c9063b436cedf0567480fe487ece0d1479ea9545f310cba93fa184ccbab290d"
+      },
+      {
+        "_path": "share/jupyter/kernels/python3/logo-svg.svg",
+        "path_type": "hardlink",
+        "sha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f",
+        "size_in_bytes": 9605,
+        "sha256_in_prefix": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\ipykernel-7.3.0-py311h4442805_0",
+    "type": 1
+  },
+  "requested_specs": [
+    "ipykernel"
+  ]
+}

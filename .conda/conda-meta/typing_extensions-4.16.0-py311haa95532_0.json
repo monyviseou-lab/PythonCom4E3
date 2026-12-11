@@ -1,0 +1,105 @@
+{
+  "name": "typing_extensions",
+  "version": "4.16.0",
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "typing_extensions-4.16.0-py311haa95532_0.conda",
+  "md5": "3134d7aed72ad19b70c71dd34a0d37ea",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/typing_extensions-4.16.0-py311haa95532_0.conda",
+  "sha256": "75c7809a08136f3af9f7b3142cc7d351cd36fdd66384a0c349c487a1d3471c03",
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "constrains": [],
+  "license": "PSF-2.0",
+  "timestamp": 1784101118000,
+  "size": 102242,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\typing_extensions-4.16.0-py311haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\typing_extensions-4.16.0-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/__pycache__/typing_extensions.cpython-311.pyc",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/INSTALLER",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/RECORD",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/REQUESTED",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/WHEEL",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/direct_url.json",
+    "Lib/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+    "Lib/site-packages/typing_extensions.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/__pycache__/typing_extensions.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5d7aa7e0263d10534e8e018b952f875e082db644cdab29bfb8dc2a451e0f8b76",
+        "size_in_bytes": 182636,
+        "sha256_in_prefix": "5d7aa7e0263d10534e8e018b952f875e082db644cdab29bfb8dc2a451e0f8b76"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "size_in_bytes": 3310,
+        "sha256_in_prefix": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2fb2314ee626ad508dfd1b06d541c02e9aaeedfa01171c8971a4cc66595cfe7e",
+        "size_in_bytes": 786,
+        "sha256_in_prefix": "2fb2314ee626ad508dfd1b06d541c02e9aaeedfa01171c8971a4cc66595cfe7e"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "c4371dea772f9c37d47acdb0c43fb23143d3a1d1a61f2474aac840ac417f208c",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "c4371dea772f9c37d47acdb0c43fb23143d3a1d1a61f2474aac840ac417f208c"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions-4.16.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+        "size_in_bytes": 13936,
+        "sha256_in_prefix": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+      },
+      {
+        "_path": "Lib/site-packages/typing_extensions.py",
+        "path_type": "hardlink",
+        "sha256": "4040ca1a1ecbee00d1385c12a93084d1c5bd46f0b774f07e5ae7e91c4f55e696",
+        "size_in_bytes": 165012,
+        "sha256_in_prefix": "4040ca1a1ecbee00d1385c12a93084d1c5bd46f0b774f07e5ae7e91c4f55e696"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\typing_extensions-4.16.0-py311haa95532_0",
+    "type": 1
+  }
+}

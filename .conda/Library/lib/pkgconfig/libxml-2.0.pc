@@ -1,0 +1,11 @@
+prefix=C:/School/Year4/Intelligence System Development/.conda/Library 
+exec_prefix=C:/School/Year4/Intelligence System Development/.conda/Library 
+libdir=C:/School/Year4/Intelligence System Development/.conda/Library/lib 
+includedir=C:/School/Year4/Intelligence System Development/.conda/Library/include 
+modules=0 
+Name: libXML 
+Version: 2.13.9 
+Description: libXML library version2. 
+Requires: 
+Libs: -LC:/School/Year4/Intelligence System Development/.conda/Library/lib -lxml2 -liconv -lz 
+Cflags: -IC:/School/Year4/Intelligence System Development/.conda/Library/include/libxml2 -IC:/School/Year4/Intelligence System Development/.conda/Library/include 

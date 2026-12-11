@@ -1,0 +1,217 @@
+{
+  "name": "executing",
+  "version": "2.3.0",
+  "build": "py311haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "executing-2.3.0-py311haa95532_0.conda",
+  "md5": "653d4c9c02175a10ef4ce7b8f3c21da1",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/executing-2.3.0-py311haa95532_0.conda",
+  "sha256": "f479f909f3cea212975d0bcf5caad065bf610bc6ed7c3f9e326b8036856cb4a2",
+  "depends": [
+    "python >=3.11,<3.12.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1793197471000,
+  "size": 366085,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\executing-2.3.0-py311haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\executing-2.3.0-py311haa95532_0",
+  "files": [
+    "Lib/site-packages/executing-2.3.0.dist-info/INSTALLER",
+    "Lib/site-packages/executing-2.3.0.dist-info/METADATA",
+    "Lib/site-packages/executing-2.3.0.dist-info/RECORD",
+    "Lib/site-packages/executing-2.3.0.dist-info/REQUESTED",
+    "Lib/site-packages/executing-2.3.0.dist-info/WHEEL",
+    "Lib/site-packages/executing-2.3.0.dist-info/direct_url.json",
+    "Lib/site-packages/executing-2.3.0.dist-info/licenses/LICENSE.txt",
+    "Lib/site-packages/executing-2.3.0.dist-info/top_level.txt",
+    "Lib/site-packages/executing/__init__.py",
+    "Lib/site-packages/executing/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/executing/__pycache__/_exceptions.cpython-311.pyc",
+    "Lib/site-packages/executing/__pycache__/_position_node_finder.cpython-311.pyc",
+    "Lib/site-packages/executing/__pycache__/_pytest_utils.cpython-311.pyc",
+    "Lib/site-packages/executing/__pycache__/_utils.cpython-311.pyc",
+    "Lib/site-packages/executing/__pycache__/executing.cpython-311.pyc",
+    "Lib/site-packages/executing/__pycache__/version.cpython-311.pyc",
+    "Lib/site-packages/executing/_exceptions.py",
+    "Lib/site-packages/executing/_position_node_finder.py",
+    "Lib/site-packages/executing/_pytest_utils.py",
+    "Lib/site-packages/executing/_utils.py",
+    "Lib/site-packages/executing/executing.py",
+    "Lib/site-packages/executing/py.typed",
+    "Lib/site-packages/executing/version.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "1793fae414788fbcf662a63ef77ea6b3832aa03a6be38c5b821bcc8e1e875efa",
+        "size_in_bytes": 9297,
+        "sha256_in_prefix": "1793fae414788fbcf662a63ef77ea6b3832aa03a6be38c5b821bcc8e1e875efa"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "90eb3c0e7443fab4604d687d92606d166abc48c17c0a610e1a09072f43cd7fa8",
+        "size_in_bytes": 1702,
+        "sha256_in_prefix": "90eb3c0e7443fab4604d687d92606d166abc48c17c0a610e1a09072f43cd7fa8"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "00857cb59bfa9e99ce8a3cc826e3f346a6053c64f8f972f607548c2edc3b8a0b",
+        "size_in_bytes": 99,
+        "sha256_in_prefix": "00857cb59bfa9e99ce8a3cc826e3f346a6053c64f8f972f607548c2edc3b8a0b"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "a476a2cb0ef4c41450340a577a28b91ac4c7f669136b2ee148047fabd5fc4181",
+        "size_in_bytes": 1066,
+        "sha256_in_prefix": "a476a2cb0ef4c41450340a577a28b91ac4c7f669136b2ee148047fabd5fc4181"
+      },
+      {
+        "_path": "Lib/site-packages/executing-2.3.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "6fd46d7f736d4aa734fca6a4e8bfe5be76dd28f0341948a6da9f9770542c7f98",
+        "size_in_bytes": 10,
+        "sha256_in_prefix": "6fd46d7f736d4aa734fca6a4e8bfe5be76dd28f0341948a6da9f9770542c7f98"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "398130c917dc744c662d3abea55955e924f93cf723bf1f6bd660cac0fd347635",
+        "size_in_bytes": 835,
+        "sha256_in_prefix": "398130c917dc744c662d3abea55955e924f93cf723bf1f6bd660cac0fd347635"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "423a71b391b92196f0f4400f181ecf3365fcd792c4c368973673b32402be8b0e",
+        "size_in_bytes": 1218,
+        "sha256_in_prefix": "423a71b391b92196f0f4400f181ecf3365fcd792c4c368973673b32402be8b0e"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/_exceptions.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "78385f2ee9d37312f7791169a2a8d50bdd14b46691003ce3cbe0561dd2b52edc",
+        "size_in_bytes": 1368,
+        "sha256_in_prefix": "78385f2ee9d37312f7791169a2a8d50bdd14b46691003ce3cbe0561dd2b52edc"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/_position_node_finder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d675f5dbcc89194a93a54a3282bef30d40cb4992fb437979be9d39abe1501282",
+        "size_in_bytes": 43375,
+        "sha256_in_prefix": "d675f5dbcc89194a93a54a3282bef30d40cb4992fb437979be9d39abe1501282"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/_pytest_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3d15cf2a7c9a044ecc83efb585e6d0b3c0fd2bdb26ee5f8e37fb2141d6e9583f",
+        "size_in_bytes": 730,
+        "sha256_in_prefix": "3d15cf2a7c9a044ecc83efb585e6d0b3c0fd2bdb26ee5f8e37fb2141d6e9583f"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a03ddb1e15f9dda0967da4517bee6d25252d957b3cccd086bfb53c62077322e5",
+        "size_in_bytes": 6298,
+        "sha256_in_prefix": "a03ddb1e15f9dda0967da4517bee6d25252d957b3cccd086bfb53c62077322e5"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/executing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "69d2b803ac1097f25336c4081ed3c58ca5b4ba673e74b7cb1d00d91b00c9c2d3",
+        "size_in_bytes": 55409,
+        "sha256_in_prefix": "69d2b803ac1097f25336c4081ed3c58ca5b4ba673e74b7cb1d00d91b00c9c2d3"
+      },
+      {
+        "_path": "Lib/site-packages/executing/__pycache__/version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7f56b31cacca24c378eb2bed352bee5f956d121ae1d34471a05d3119657e990f",
+        "size_in_bytes": 167,
+        "sha256_in_prefix": "7f56b31cacca24c378eb2bed352bee5f956d121ae1d34471a05d3119657e990f"
+      },
+      {
+        "_path": "Lib/site-packages/executing/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "f7f6d510277fc259ad4e349a81e519377d222a1a67b3093b7ae1cca31cf05004",
+        "size_in_bytes": 551,
+        "sha256_in_prefix": "f7f6d510277fc259ad4e349a81e519377d222a1a67b3093b7ae1cca31cf05004"
+      },
+      {
+        "_path": "Lib/site-packages/executing/_position_node_finder.py",
+        "path_type": "hardlink",
+        "sha256": "3f20f63f13b67b3b83b3f5ebf070e36dbc8c16e147eadc4c2dbd055d316a813f",
+        "size_in_bytes": 41801,
+        "sha256_in_prefix": "3f20f63f13b67b3b83b3f5ebf070e36dbc8c16e147eadc4c2dbd055d316a813f"
+      },
+      {
+        "_path": "Lib/site-packages/executing/_pytest_utils.py",
+        "path_type": "hardlink",
+        "sha256": "1ff29ff813a8aa53fa573c38b24934a1441c0078b6181dae39cef75e03a5b987",
+        "size_in_bytes": 347,
+        "sha256_in_prefix": "1ff29ff813a8aa53fa573c38b24934a1441c0078b6181dae39cef75e03a5b987"
+      },
+      {
+        "_path": "Lib/site-packages/executing/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "248766c768c09854f2bf2bea20f39b450ef96609cddcc2e6412ad7620acedf17",
+        "size_in_bytes": 4132,
+        "sha256_in_prefix": "248766c768c09854f2bf2bea20f39b450ef96609cddcc2e6412ad7620acedf17"
+      },
+      {
+        "_path": "Lib/site-packages/executing/executing.py",
+        "path_type": "hardlink",
+        "sha256": "81637a624ad4ca719faa1e95f7170c280a443e5318d9ecd5e9b23108618bacbd",
+        "size_in_bytes": 40147,
+        "sha256_in_prefix": "81637a624ad4ca719faa1e95f7170c280a443e5318d9ecd5e9b23108618bacbd"
+      },
+      {
+        "_path": "Lib/site-packages/executing/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/executing/version.py",
+        "path_type": "hardlink",
+        "sha256": "2ffefba2ce9fcf14365c54bcaa1d3a5350deb6b773d173f1383c0f3e9f0d2c0b",
+        "size_in_bytes": 21,
+        "sha256_in_prefix": "2ffefba2ce9fcf14365c54bcaa1d3a5350deb6b773d173f1383c0f3e9f0d2c0b"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\executing-2.3.0-py311haa95532_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "name": "matplotlib-inline",
+  "version": "0.2.2",
+  "build": "py311haa95532_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "matplotlib-inline-0.2.2-py311haa95532_1.conda",
+  "md5": "5dd89b58a0dbf260b99794d4b5ff5e1e",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/matplotlib-inline-0.2.2-py311haa95532_1.conda",
+  "sha256": "4a7676f341d11b7fd506622c76ffbcb9b6b2cf92a0f0027e414c30f5422febf1",
+  "depends": [
+    "python >=3.11,<3.12.0a0",
+    "traitlets"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1793377045000,
+  "size": 21983,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\matplotlib-inline-0.2.2-py311haa95532_1.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\matplotlib-inline-0.2.2-py311haa95532_1",
+  "files": [
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/INSTALLER",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/METADATA",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/RECORD",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/REQUESTED",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/WHEEL",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/direct_url.json",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/entry_points.txt",
+    "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/licenses/LICENSE",
+    "Lib/site-packages/matplotlib_inline/__init__.py",
+    "Lib/site-packages/matplotlib_inline/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/matplotlib_inline/__pycache__/backend_inline.cpython-311.pyc",
+    "Lib/site-packages/matplotlib_inline/__pycache__/config.cpython-311.pyc",
+    "Lib/site-packages/matplotlib_inline/backend_inline.py",
+    "Lib/site-packages/matplotlib_inline/config.py",
+    "Lib/site-packages/matplotlib_inline/py.typed"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "684982bd9fcaaabcc4324bf3bc0d9ef20ae6ce2cd041768d5e85e8ed3f7f2dd5",
+        "size_in_bytes": 2425,
+        "sha256_in_prefix": "684982bd9fcaaabcc4324bf3bc0d9ef20ae6ce2cd041768d5e85e8ed3f7f2dd5"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "f3085ee0fe9f5bc6c079668b6a9c45faa688de16f6ceaf17d07102b2afb1ed5a",
+        "size_in_bytes": 1279,
+        "sha256_in_prefix": "f3085ee0fe9f5bc6c079668b6a9c45faa688de16f6ceaf17d07102b2afb1ed5a"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "96a37c8d7b7f425a05386731f644adbd66ebca17c45e8236176cfe614466df9d",
+        "size_in_bytes": 81,
+        "sha256_in_prefix": "96a37c8d7b7f425a05386731f644adbd66ebca17c45e8236176cfe614466df9d"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "45d5087b6e7649e6b45421be6ef37d24673733429d6662c0019932416669c642",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "45d5087b6e7649e6b45421be6ef37d24673733429d6662c0019932416669c642"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "a934533dc0126f89920e297c3ea9f0ef7e74d0225f1346125fe3297737d1a8f3",
+        "size_in_bytes": 62,
+        "sha256_in_prefix": "a934533dc0126f89920e297c3ea9f0ef7e74d0225f1346125fe3297737d1a8f3"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline-0.2.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "8521b036c6448e0e0aa7213d4713b6fdee0f4c64c9f320450f77346bf5c0e8e4",
+        "size_in_bytes": 1538,
+        "sha256_in_prefix": "8521b036c6448e0e0aa7213d4713b6fdee0f4c64c9f320450f77346bf5c0e8e4"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3334c8611592701e29fa9a0058ff812b83a91c9fa424fd9648d46e2e2070ca67",
+        "size_in_bytes": 316,
+        "sha256_in_prefix": "3334c8611592701e29fa9a0058ff812b83a91c9fa424fd9648d46e2e2070ca67"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e8df70a2f33c5432366f29e9a596f63e901bc1dbdd3710cde798242948afd1d1",
+        "size_in_bytes": 625,
+        "sha256_in_prefix": "e8df70a2f33c5432366f29e9a596f63e901bc1dbdd3710cde798242948afd1d1"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__pycache__/backend_inline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cc7b2366341ab498111616bd19c5e8f99239f494262304cf5555df18b5172f9a",
+        "size_in_bytes": 14449,
+        "sha256_in_prefix": "cc7b2366341ab498111616bd19c5e8f99239f494262304cf5555df18b5172f9a"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/__pycache__/config.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "340713dff78f5bf3a5885f7ab81d1e837e97b4a160ddadf5bbd6450453717c6c",
+        "size_in_bytes": 5054,
+        "sha256_in_prefix": "340713dff78f5bf3a5885f7ab81d1e837e97b4a160ddadf5bbd6450453717c6c"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/backend_inline.py",
+        "path_type": "hardlink",
+        "sha256": "490dfc61ac1072d66fec319a396c21a7bfe94a69b26c1ea5c38c7ecf2e39230f",
+        "size_in_bytes": 12171,
+        "sha256_in_prefix": "490dfc61ac1072d66fec319a396c21a7bfe94a69b26c1ea5c38c7ecf2e39230f"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/config.py",
+        "path_type": "hardlink",
+        "sha256": "45a13f5b3a2bf94fedd5aae58edb0ccfbc82b5b5fd6382fd7de6fa3f4d3bf04d",
+        "size_in_bytes": 4014,
+        "sha256_in_prefix": "45a13f5b3a2bf94fedd5aae58edb0ccfbc82b5b5fd6382fd7de6fa3f4d3bf04d"
+      },
+      {
+        "_path": "Lib/site-packages/matplotlib_inline/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\matplotlib-inline-0.2.2-py311haa95532_1",
+    "type": 1
+  }
+}

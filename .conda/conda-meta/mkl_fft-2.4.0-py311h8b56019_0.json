@@ -1,0 +1,554 @@
+{
+  "name": "mkl_fft",
+  "version": "2.4.0",
+  "build": "py311h8b56019_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "mkl_fft-2.4.0-py311h8b56019_0.conda",
+  "md5": "c11160c6c37366f480771d545c282db6",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/mkl_fft-2.4.0-py311h8b56019_0.conda",
+  "sha256": "54b4098e0b2969ca520a555bdc26ff7c7bcb591988300b63153772d50b3a11ea",
+  "depends": [
+    "blas * mkl",
+    "mkl >=2025.0.0,<2026.0a0",
+    "mkl-service >=2.3.0,<3.0a0",
+    "numpy >=1.26.4",
+    "python >=3.11,<3.12.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "constrains": [
+    "scipy >=1.10"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1792498136000,
+  "size": 200166,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\mkl_fft-2.4.0-py311h8b56019_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\mkl_fft-2.4.0-py311h8b56019_0",
+  "files": [
+    "Lib/site-packages/mkl_fft-2.4.0.dist-info/INSTALLER",
+    "Lib/site-packages/mkl_fft-2.4.0.dist-info/METADATA",
+    "Lib/site-packages/mkl_fft-2.4.0.dist-info/RECORD",
+    "Lib/site-packages/mkl_fft-2.4.0.dist-info/REQUESTED",
+    "Lib/site-packages/mkl_fft-2.4.0.dist-info/WHEEL",
+    "Lib/site-packages/mkl_fft-2.4.0.dist-info/direct_url.json",
+    "Lib/site-packages/mkl_fft/__init__.py",
+    "Lib/site-packages/mkl_fft/__main__.py",
+    "Lib/site-packages/mkl_fft/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/__main__.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/_fft_utils.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/_init_helper.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/_mkl_fft.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/_patch_numpy.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/_patch_startup.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/_version.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/patch.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/__pycache__/with_patch.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/_fft_utils.py",
+    "Lib/site-packages/mkl_fft/_init_helper.py",
+    "Lib/site-packages/mkl_fft/_mkl_fft.py",
+    "Lib/site-packages/mkl_fft/_patch_numpy.py",
+    "Lib/site-packages/mkl_fft/_patch_startup.py",
+    "Lib/site-packages/mkl_fft/_pydfti.cp311-win_amd64.lib",
+    "Lib/site-packages/mkl_fft/_pydfti.cp311-win_amd64.pyd",
+    "Lib/site-packages/mkl_fft/_version.py",
+    "Lib/site-packages/mkl_fft/interfaces/__init__.py",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/_float_utils.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/_numpy_fft.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/_numpy_helper.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/_scipy_fft.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/numpy_fft.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/__pycache__/scipy_fft.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/interfaces/_float_utils.py",
+    "Lib/site-packages/mkl_fft/interfaces/_numpy_fft.py",
+    "Lib/site-packages/mkl_fft/interfaces/_numpy_helper.py",
+    "Lib/site-packages/mkl_fft/interfaces/_scipy_fft.py",
+    "Lib/site-packages/mkl_fft/interfaces/numpy_fft.py",
+    "Lib/site-packages/mkl_fft/interfaces/scipy_fft.py",
+    "Lib/site-packages/mkl_fft/patch.py",
+    "Lib/site-packages/mkl_fft/tests/__init__.py",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/helper.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/test_cli.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/test_dispatch_equivalence.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/test_fft1d.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/test_fftnd.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/test_interfaces.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/__pycache__/test_patch.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/helper.py",
+    "Lib/site-packages/mkl_fft/tests/test_cli.py",
+    "Lib/site-packages/mkl_fft/tests/test_dispatch_equivalence.py",
+    "Lib/site-packages/mkl_fft/tests/test_fft1d.py",
+    "Lib/site-packages/mkl_fft/tests/test_fftnd.py",
+    "Lib/site-packages/mkl_fft/tests/test_interfaces.py",
+    "Lib/site-packages/mkl_fft/tests/test_patch.py",
+    "Lib/site-packages/mkl_fft/tests/third_party/numpy/__pycache__/test_fft.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/third_party/numpy/test_fft.py",
+    "Lib/site-packages/mkl_fft/tests/third_party/scipy/__pycache__/test_basic.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/third_party/scipy/__pycache__/test_multithreading.cpython-311.pyc",
+    "Lib/site-packages/mkl_fft/tests/third_party/scipy/test_basic.py",
+    "Lib/site-packages/mkl_fft/tests/third_party/scipy/test_multithreading.py",
+    "Lib/site-packages/mkl_fft/with_patch.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/mkl_fft-2.4.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft-2.4.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "475eaa5765e864e321129d3a0d02b996dc053b35c5d7726433229e3b95ac7c13",
+        "size_in_bytes": 8954,
+        "sha256_in_prefix": "475eaa5765e864e321129d3a0d02b996dc053b35c5d7726433229e3b95ac7c13"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft-2.4.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "c003a148272be010c723acce11dd4b278c94c639af66ce650b0fa29cad9453f2",
+        "size_in_bytes": 4706,
+        "sha256_in_prefix": "c003a148272be010c723acce11dd4b278c94c639af66ce650b0fa29cad9453f2"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft-2.4.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft-2.4.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "25d2d35a173bde827e96a4c16068225689edaffbe1cf0cdba403a29ffd9bc532",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "25d2d35a173bde827e96a4c16068225689edaffbe1cf0cdba403a29ffd9bc532"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft-2.4.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0e02c342a4489373e3049493934f5a46747c138808de0c893f8bfb69cd97180a",
+        "size_in_bytes": 97,
+        "sha256_in_prefix": "0e02c342a4489373e3049493934f5a46747c138808de0c893f8bfb69cd97180a"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f81bb78bb0125f959317f2a4f3c138d2ff0b4df424d6ab6c17a0fd9ae390b35f",
+        "size_in_bytes": 2195,
+        "sha256_in_prefix": "f81bb78bb0125f959317f2a4f3c138d2ff0b4df424d6ab6c17a0fd9ae390b35f"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "95d2d6a902d9cfd9c4be598d31414987e9078894cd2204c90ba1f9d8150fb990",
+        "size_in_bytes": 3141,
+        "sha256_in_prefix": "95d2d6a902d9cfd9c4be598d31414987e9078894cd2204c90ba1f9d8150fb990"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "81360fd6173dee9f2e892461d07f09a2ac742eb2c6e0ea870e5a86e4803122bf",
+        "size_in_bytes": 966,
+        "sha256_in_prefix": "81360fd6173dee9f2e892461d07f09a2ac742eb2c6e0ea870e5a86e4803122bf"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7e2eb4fcda254b441ca2c5694aa0bab2179de05a0b828f313657a430ea08f237",
+        "size_in_bytes": 2571,
+        "sha256_in_prefix": "7e2eb4fcda254b441ca2c5694aa0bab2179de05a0b828f313657a430ea08f237"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/_fft_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d9b5563a87badbe0ffc107f667cd9da6aac4cfb91d94845a3570f0babf23d1e4",
+        "size_in_bytes": 27629,
+        "sha256_in_prefix": "d9b5563a87badbe0ffc107f667cd9da6aac4cfb91d94845a3570f0babf23d1e4"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/_init_helper.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "33a4f6ef85ab6f0c9360dcca195e9bb9e4436a14907c8e4488f947db1b0e85e9",
+        "size_in_bytes": 839,
+        "sha256_in_prefix": "33a4f6ef85ab6f0c9360dcca195e9bb9e4436a14907c8e4488f947db1b0e85e9"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/_mkl_fft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "688c94cf4ce712fa91be1bc4092438d5c2c22e88255daffbf8d4fa0f78791211",
+        "size_in_bytes": 3652,
+        "sha256_in_prefix": "688c94cf4ce712fa91be1bc4092438d5c2c22e88255daffbf8d4fa0f78791211"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/_patch_numpy.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "eb8ecdaf85c5dd7aa784c016a1991fdcfb5f788b4f4744b40af5c1d96ca0b5b1",
+        "size_in_bytes": 7818,
+        "sha256_in_prefix": "eb8ecdaf85c5dd7aa784c016a1991fdcfb5f788b4f4744b40af5c1d96ca0b5b1"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/_patch_startup.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "653bb8774c789e541c192815202b993fdb9f7b2b9fb205e90bcce53eddf69f86",
+        "size_in_bytes": 421,
+        "sha256_in_prefix": "653bb8774c789e541c192815202b993fdb9f7b2b9fb205e90bcce53eddf69f86"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/_version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d39ab58f119c1c562b753387b9c12ecd6cd91a19b072b9bd84f0df608725e266",
+        "size_in_bytes": 166,
+        "sha256_in_prefix": "d39ab58f119c1c562b753387b9c12ecd6cd91a19b072b9bd84f0df608725e266"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/patch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "498059c23f395c5cf570af902b9aeff96069600f13e3b85b2698eb6cafe5db0f",
+        "size_in_bytes": 5539,
+        "sha256_in_prefix": "498059c23f395c5cf570af902b9aeff96069600f13e3b85b2698eb6cafe5db0f"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/__pycache__/with_patch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb2754087582793232ab31cf1c81cef7dfcf9da6d6d0e1682d6d60b91b2cf955",
+        "size_in_bytes": 3290,
+        "sha256_in_prefix": "cb2754087582793232ab31cf1c81cef7dfcf9da6d6d0e1682d6d60b91b2cf955"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_fft_utils.py",
+        "path_type": "hardlink",
+        "sha256": "8f21ab369e56cb64e62f8390978b6bc7e99b3f95c54b0fdc916e5b2217eef0a1",
+        "size_in_bytes": 24254,
+        "sha256_in_prefix": "8f21ab369e56cb64e62f8390978b6bc7e99b3f95c54b0fdc916e5b2217eef0a1"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_init_helper.py",
+        "path_type": "hardlink",
+        "sha256": "26e79d0ae01e29e879ab03edb76985362718d28a9d0d6f3dda802758fdddef13",
+        "size_in_bytes": 2028,
+        "sha256_in_prefix": "26e79d0ae01e29e879ab03edb76985362718d28a9d0d6f3dda802758fdddef13"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_mkl_fft.py",
+        "path_type": "hardlink",
+        "sha256": "47204fefe7a0ae604d3272800d6c9b5856224bbf34e2d298cd5c23c28f6c78d6",
+        "size_in_bytes": 3827,
+        "sha256_in_prefix": "47204fefe7a0ae604d3272800d6c9b5856224bbf34e2d298cd5c23c28f6c78d6"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_patch_numpy.py",
+        "path_type": "hardlink",
+        "sha256": "87a9f7813b69f95c32941f78f6f315d395253ed3573335754a560b37327f6218",
+        "size_in_bytes": 6300,
+        "sha256_in_prefix": "87a9f7813b69f95c32941f78f6f315d395253ed3573335754a560b37327f6218"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_patch_startup.py",
+        "path_type": "hardlink",
+        "sha256": "c01e23096fecc6bda815448f591d0c4860bafb2a1c0510f185ec4b916e2bf912",
+        "size_in_bytes": 1705,
+        "sha256_in_prefix": "c01e23096fecc6bda815448f591d0c4860bafb2a1c0510f185ec4b916e2bf912"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_pydfti.cp311-win_amd64.lib",
+        "path_type": "hardlink",
+        "sha256": "6d1413ffec95f3e833180e190bc6f2f7a4c2012e8906db7819e1854bf22fdf13",
+        "size_in_bytes": 2012,
+        "sha256_in_prefix": "6d1413ffec95f3e833180e190bc6f2f7a4c2012e8906db7819e1854bf22fdf13"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_pydfti.cp311-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "030342dba866a7aa8b13d2866e4aa469f819f8ce52475a22c802842c811298fc",
+        "size_in_bytes": 192328,
+        "sha256_in_prefix": "030342dba866a7aa8b13d2866e4aa469f819f8ce52475a22c802842c811298fc"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/_version.py",
+        "path_type": "hardlink",
+        "sha256": "c8b685bddf8af34aecfc295155850b4ad8a392893845f61269a9c8b7f13e68a3",
+        "size_in_bytes": 22,
+        "sha256_in_prefix": "c8b685bddf8af34aecfc295155850b4ad8a392893845f61269a9c8b7f13e68a3"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7aaa36530761d36e3b3a77bb07c7af6cebe35ef1c48208f3afbc9a0df66a4166",
+        "size_in_bytes": 1829,
+        "sha256_in_prefix": "7aaa36530761d36e3b3a77bb07c7af6cebe35ef1c48208f3afbc9a0df66a4166"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "904388e8a4e084fdc8dd01104d2544aca435e6c55219471469e32f47a15e36d4",
+        "size_in_bytes": 592,
+        "sha256_in_prefix": "904388e8a4e084fdc8dd01104d2544aca435e6c55219471469e32f47a15e36d4"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/_float_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "08d3b787f777ac86b5b1ca10c56db64cfc41213b3c6115961ff256661b04b88f",
+        "size_in_bytes": 3422,
+        "sha256_in_prefix": "08d3b787f777ac86b5b1ca10c56db64cfc41213b3c6115961ff256661b04b88f"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/_numpy_fft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0b703f98f4ac792cf78fd333d32f40425e3d5292cd072a3be86bc5efbfb19a3e",
+        "size_in_bytes": 9654,
+        "sha256_in_prefix": "0b703f98f4ac792cf78fd333d32f40425e3d5292cd072a3be86bc5efbfb19a3e"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/_numpy_helper.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d28fa0379b462bb12102b2e2bacb4189b30f1c66c81caa96c7d508f68bb096b8",
+        "size_in_bytes": 4354,
+        "sha256_in_prefix": "d28fa0379b462bb12102b2e2bacb4189b30f1c66c81caa96c7d508f68bb096b8"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/_scipy_fft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dbba6d57575b10aaff06d19b4d8b313259ed7e7cb3064065416f125c4088c630",
+        "size_in_bytes": 23932,
+        "sha256_in_prefix": "dbba6d57575b10aaff06d19b4d8b313259ed7e7cb3064065416f125c4088c630"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/numpy_fft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4bf221d175ac66370910cc2c0d6b4aa06ebf0e2bf599f8b89c8d2b65cdc96697",
+        "size_in_bytes": 821,
+        "sha256_in_prefix": "4bf221d175ac66370910cc2c0d6b4aa06ebf0e2bf599f8b89c8d2b65cdc96697"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/__pycache__/scipy_fft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2ba272cbc1ad582e75c09cfab8a8c223541ed60d3bc608c1c4a9c88aea221489",
+        "size_in_bytes": 1425,
+        "sha256_in_prefix": "2ba272cbc1ad582e75c09cfab8a8c223541ed60d3bc608c1c4a9c88aea221489"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/_float_utils.py",
+        "path_type": "hardlink",
+        "sha256": "460b3767e9ff70f78349f23e0c9aaa2b40c57348b5e0789eb3f72b9b084b93a7",
+        "size_in_bytes": 3680,
+        "sha256_in_prefix": "460b3767e9ff70f78349f23e0c9aaa2b40c57348b5e0789eb3f72b9b084b93a7"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/_numpy_fft.py",
+        "path_type": "hardlink",
+        "sha256": "7519c8220023df73f5d836b388c663f43245e0f819eecf41ef0d9e5480b000ec",
+        "size_in_bytes": 8906,
+        "sha256_in_prefix": "7519c8220023df73f5d836b388c663f43245e0f819eecf41ef0d9e5480b000ec"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/_numpy_helper.py",
+        "path_type": "hardlink",
+        "sha256": "a76fe86a664ece16db39718d9f6c5bfe75eed1cd4d1338491e6b9869082db302",
+        "size_in_bytes": 4118,
+        "sha256_in_prefix": "a76fe86a664ece16db39718d9f6c5bfe75eed1cd4d1338491e6b9869082db302"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/_scipy_fft.py",
+        "path_type": "hardlink",
+        "sha256": "f29c70b0dfd3c62c95862fd67ff414504fd29a425d91a4bfd19da680d8d3b479",
+        "size_in_bytes": 17666,
+        "sha256_in_prefix": "f29c70b0dfd3c62c95862fd67ff414504fd29a425d91a4bfd19da680d8d3b479"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/numpy_fft.py",
+        "path_type": "hardlink",
+        "sha256": "8a43870132455e340a7f0eb0dc1d810abbdb2d72345b94747c7b98c3a6f393ab",
+        "size_in_bytes": 2081,
+        "sha256_in_prefix": "8a43870132455e340a7f0eb0dc1d810abbdb2d72345b94747c7b98c3a6f393ab"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/interfaces/scipy_fft.py",
+        "path_type": "hardlink",
+        "sha256": "3ac9e4f2febc067417ecc8552d3e74053ca2f5e2177dba3e8d0117329957eb78",
+        "size_in_bytes": 2490,
+        "sha256_in_prefix": "3ac9e4f2febc067417ecc8552d3e74053ca2f5e2177dba3e8d0117329957eb78"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/patch.py",
+        "path_type": "hardlink",
+        "sha256": "1a2d5af3e87bc08818b37bced74d4a8cbe72081ae55c0ea61ae37a3f2cff9e65",
+        "size_in_bytes": 4954,
+        "sha256_in_prefix": "1a2d5af3e87bc08818b37bced74d4a8cbe72081ae55c0ea61ae37a3f2cff9e65"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "39dcdf381912b42817ca89c4211263f1e5ead42fd8368422e4cced29e467b543",
+        "size_in_bytes": 152,
+        "sha256_in_prefix": "39dcdf381912b42817ca89c4211263f1e5ead42fd8368422e4cced29e467b543"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/helper.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9ed6ec79bb51d3462cc9fde73705ca02d4ca6c87c7ad6fa84dd525f6dcc98e31",
+        "size_in_bytes": 492,
+        "sha256_in_prefix": "9ed6ec79bb51d3462cc9fde73705ca02d4ca6c87c7ad6fa84dd525f6dcc98e31"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/test_cli.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "98b3b8abc27766de8895850665e47f70fb2a87d8816ad8650c7e42cd0f0fdc6a",
+        "size_in_bytes": 7680,
+        "sha256_in_prefix": "98b3b8abc27766de8895850665e47f70fb2a87d8816ad8650c7e42cd0f0fdc6a"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/test_dispatch_equivalence.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2d72e66f3137a58b1b3b2fc4c6db9b3509a577106ba7919c74e1dc09f5ba168c",
+        "size_in_bytes": 26527,
+        "sha256_in_prefix": "2d72e66f3137a58b1b3b2fc4c6db9b3509a577106ba7919c74e1dc09f5ba168c"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/test_fft1d.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d84e6f6761ecebab587e1b6d1a603907dd411b5cc7a6b179a940aa1239d3c6a0",
+        "size_in_bytes": 37581,
+        "sha256_in_prefix": "d84e6f6761ecebab587e1b6d1a603907dd411b5cc7a6b179a940aa1239d3c6a0"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/test_fftnd.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4f069a9bb96688b412e67cd5327ed4cb2ce3216aef672aa7bc82138fc145b2f0",
+        "size_in_bytes": 28553,
+        "sha256_in_prefix": "4f069a9bb96688b412e67cd5327ed4cb2ce3216aef672aa7bc82138fc145b2f0"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/test_interfaces.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7a6922ae0a3590ca8ca60dbbc4edc04ef1d2bac0eab71e2aae5caaefd7ea7669",
+        "size_in_bytes": 13381,
+        "sha256_in_prefix": "7a6922ae0a3590ca8ca60dbbc4edc04ef1d2bac0eab71e2aae5caaefd7ea7669"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/__pycache__/test_patch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4ca0daae69c635656b536a571daf2b220d8f601fbc42b1fad914a723ea808f2d",
+        "size_in_bytes": 4145,
+        "sha256_in_prefix": "4ca0daae69c635656b536a571daf2b220d8f601fbc42b1fad914a723ea808f2d"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/helper.py",
+        "path_type": "hardlink",
+        "sha256": "d14ccb417470449393dc9678152eeff94f86c649b354a21e795f9e85f8e4ad00",
+        "size_in_bytes": 1713,
+        "sha256_in_prefix": "d14ccb417470449393dc9678152eeff94f86c649b354a21e795f9e85f8e4ad00"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/test_cli.py",
+        "path_type": "hardlink",
+        "sha256": "6d6aab0f47aad09e6a987c61c137dc9174ac1f766b0a126ce5eabae4b3bcdab3",
+        "size_in_bytes": 5373,
+        "sha256_in_prefix": "6d6aab0f47aad09e6a987c61c137dc9174ac1f766b0a126ce5eabae4b3bcdab3"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/test_dispatch_equivalence.py",
+        "path_type": "hardlink",
+        "sha256": "83b8ffba3b04e2d8a58446074827bc899f54c74ac838646f91d024a76d20fb0b",
+        "size_in_bytes": 18287,
+        "sha256_in_prefix": "83b8ffba3b04e2d8a58446074827bc899f54c74ac838646f91d024a76d20fb0b"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/test_fft1d.py",
+        "path_type": "hardlink",
+        "sha256": "19f7031a29451921730c53086f6704686b6db466c7fa03cd793088076caa871f",
+        "size_in_bytes": 18246,
+        "sha256_in_prefix": "19f7031a29451921730c53086f6704686b6db466c7fa03cd793088076caa871f"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/test_fftnd.py",
+        "path_type": "hardlink",
+        "sha256": "712fcb6ab70147d1cbc561d4aba0292b05d021c9cd9e9c07b84bf0725d1277db",
+        "size_in_bytes": 16170,
+        "sha256_in_prefix": "712fcb6ab70147d1cbc561d4aba0292b05d021c9cd9e9c07b84bf0725d1277db"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/test_interfaces.py",
+        "path_type": "hardlink",
+        "sha256": "b6d11c5695682e535438112e481be8d31b2e372409b875385bb150e027063ac6",
+        "size_in_bytes": 7496,
+        "sha256_in_prefix": "b6d11c5695682e535438112e481be8d31b2e372409b875385bb150e027063ac6"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/test_patch.py",
+        "path_type": "hardlink",
+        "sha256": "12a0ddcea22bc936489e7e8ccbc576c79380917a12967a2d1cb69859d804a129",
+        "size_in_bytes": 3317,
+        "sha256_in_prefix": "12a0ddcea22bc936489e7e8ccbc576c79380917a12967a2d1cb69859d804a129"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/third_party/numpy/__pycache__/test_fft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9102d16fb2c9cc777b7bd15d44470fbbd929520a29e1352a7f5b30a9aa2f3b8f",
+        "size_in_bytes": 48348,
+        "sha256_in_prefix": "9102d16fb2c9cc777b7bd15d44470fbbd929520a29e1352a7f5b30a9aa2f3b8f"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/third_party/numpy/test_fft.py",
+        "path_type": "hardlink",
+        "sha256": "bdbac5fc8855cde64ee052fe97d9239a98a1af581b55c5d8cda9989cbe5be3e3",
+        "size_in_bytes": 26239,
+        "sha256_in_prefix": "bdbac5fc8855cde64ee052fe97d9239a98a1af581b55c5d8cda9989cbe5be3e3"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/third_party/scipy/__pycache__/test_basic.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4cf3291811a58a3b387ae2c99dddd882fbea0168770b131f3cd0360e93eaab2c",
+        "size_in_bytes": 43301,
+        "sha256_in_prefix": "4cf3291811a58a3b387ae2c99dddd882fbea0168770b131f3cd0360e93eaab2c"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/third_party/scipy/__pycache__/test_multithreading.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "61c320e83e2511825c543eacdfe3ef59cabc5ba95d90a958d8844259ffcf96a8",
+        "size_in_bytes": 6696,
+        "sha256_in_prefix": "61c320e83e2511825c543eacdfe3ef59cabc5ba95d90a958d8844259ffcf96a8"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/third_party/scipy/test_basic.py",
+        "path_type": "hardlink",
+        "sha256": "aef4b7dad0cac8fb6511184373a0b204501e195b740ebb7bdf348fcffedeb58c",
+        "size_in_bytes": 21825,
+        "sha256_in_prefix": "aef4b7dad0cac8fb6511184373a0b204501e195b740ebb7bdf348fcffedeb58c"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/tests/third_party/scipy/test_multithreading.py",
+        "path_type": "hardlink",
+        "sha256": "c6eafa10b5f203c76ffe79d1e4ed145f78048984b3b37a025a84ab147264d398",
+        "size_in_bytes": 3133,
+        "sha256_in_prefix": "c6eafa10b5f203c76ffe79d1e4ed145f78048984b3b37a025a84ab147264d398"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_fft/with_patch.py",
+        "path_type": "hardlink",
+        "sha256": "3a7c9a15112d3cc2941544f6d227a31e0eb04acc7e5e61224a598dc77e146a70",
+        "size_in_bytes": 3447,
+        "sha256_in_prefix": "3a7c9a15112d3cc2941544f6d227a31e0eb04acc7e5e61224a598dc77e146a70"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\mkl_fft-2.4.0-py311h8b56019_0",
+    "type": 1
+  }
+}

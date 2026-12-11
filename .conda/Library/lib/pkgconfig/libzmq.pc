@@ -1,0 +1,12 @@
+prefix=C:/School/Year4/Intelligence System Development/.conda/Library
+exec_prefix=C:/School/Year4/Intelligence System Development/.conda/Library
+libdir=C:/School/Year4/Intelligence System Development/.conda/Library/lib
+includedir=C:/School/Year4/Intelligence System Development/.conda/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: -lstdc++ 
+Requires.private: 
+Cflags: -I${includedir} 

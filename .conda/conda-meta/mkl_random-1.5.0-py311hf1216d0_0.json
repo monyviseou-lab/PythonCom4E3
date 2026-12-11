@@ -1,0 +1,392 @@
+{
+  "name": "mkl_random",
+  "version": "1.5.0",
+  "build": "py311hf1216d0_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "mkl_random-1.5.0-py311hf1216d0_0.conda",
+  "md5": "bb0feaa9220a02f4ba9554c1112931dd",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/mkl_random-1.5.0-py311hf1216d0_0.conda",
+  "sha256": "51759475f8e463f692a441dc891179bd4ecf162ddc7d793bda46d2804a0ff025",
+  "depends": [
+    "blas * mkl",
+    "mkl >=2025.0.0,<2026.0a0",
+    "mkl-service >=2.3.0,<3.0a0",
+    "numpy >=1.26.4",
+    "python >=3.11,<3.12.0a0",
+    "ucrt >=10.0.20348.0",
+    "vc >=14.3,<15",
+    "vc14_runtime >=14.44.35208"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1791405354000,
+  "size": 352235,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\mkl_random-1.5.0-py311hf1216d0_0.conda",
+  "extracted_package_dir": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\mkl_random-1.5.0-py311hf1216d0_0",
+  "files": [
+    "Lib/site-packages/mkl_random-1.5.0.dist-info/INSTALLER",
+    "Lib/site-packages/mkl_random-1.5.0.dist-info/METADATA",
+    "Lib/site-packages/mkl_random-1.5.0.dist-info/RECORD",
+    "Lib/site-packages/mkl_random-1.5.0.dist-info/REQUESTED",
+    "Lib/site-packages/mkl_random-1.5.0.dist-info/WHEEL",
+    "Lib/site-packages/mkl_random-1.5.0.dist-info/direct_url.json",
+    "Lib/site-packages/mkl_random/__init__.py",
+    "Lib/site-packages/mkl_random/__main__.py",
+    "Lib/site-packages/mkl_random/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/__main__.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/_init_helper.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/_patch_numpy.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/_patch_startup.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/_version.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/patch.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/__pycache__/with_patch.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/_init_helper.py",
+    "Lib/site-packages/mkl_random/_patch_numpy.py",
+    "Lib/site-packages/mkl_random/_patch_startup.py",
+    "Lib/site-packages/mkl_random/_version.py",
+    "Lib/site-packages/mkl_random/interfaces/__init__.py",
+    "Lib/site-packages/mkl_random/interfaces/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/interfaces/__pycache__/_numpy_random.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/interfaces/__pycache__/numpy_random.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/interfaces/_numpy_random.py",
+    "Lib/site-packages/mkl_random/interfaces/numpy_random.py",
+    "Lib/site-packages/mkl_random/mklrand.cp311-win_amd64.lib",
+    "Lib/site-packages/mkl_random/mklrand.cp311-win_amd64.pyd",
+    "Lib/site-packages/mkl_random/patch.py",
+    "Lib/site-packages/mkl_random/tests/__init__.py",
+    "Lib/site-packages/mkl_random/tests/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/__pycache__/test_cli.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/__pycache__/test_patch.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/__pycache__/test_random.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/test_cli.py",
+    "Lib/site-packages/mkl_random/tests/test_patch.py",
+    "Lib/site-packages/mkl_random/tests/test_random.py",
+    "Lib/site-packages/mkl_random/tests/third_party/__init__.py",
+    "Lib/site-packages/mkl_random/tests/third_party/__pycache__/__init__.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/third_party/__pycache__/test_numpy_random.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/third_party/__pycache__/test_numpy_regression_randomstate.cpython-311.pyc",
+    "Lib/site-packages/mkl_random/tests/third_party/test_numpy_random.py",
+    "Lib/site-packages/mkl_random/tests/third_party/test_numpy_regression_randomstate.py",
+    "Lib/site-packages/mkl_random/with_patch.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/mkl_random-1.5.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random-1.5.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "80608b20e84bda5012d95747c6b8f8f45ebfb5d5bbe7b9e08b9f35ebb723863a",
+        "size_in_bytes": 6637,
+        "sha256_in_prefix": "80608b20e84bda5012d95747c6b8f8f45ebfb5d5bbe7b9e08b9f35ebb723863a"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random-1.5.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "aea9c25778020e9e2e501ce61245317c7ba71b3f0f7e34c253d4d1bd3aaa28e5",
+        "size_in_bytes": 3396,
+        "sha256_in_prefix": "aea9c25778020e9e2e501ce61245317c7ba71b3f0f7e34c253d4d1bd3aaa28e5"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random-1.5.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random-1.5.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "25d2d35a173bde827e96a4c16068225689edaffbe1cf0cdba403a29ffd9bc532",
+        "size_in_bytes": 85,
+        "sha256_in_prefix": "25d2d35a173bde827e96a4c16068225689edaffbe1cf0cdba403a29ffd9bc532"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random-1.5.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "6982aacad61d608a9509b07b729960d1053455b8f8c3caa3ce2a546fbf527a19",
+        "size_in_bytes": 100,
+        "sha256_in_prefix": "6982aacad61d608a9509b07b729960d1053455b8f8c3caa3ce2a546fbf527a19"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c91316f98c81c294c3d07363d94aa31c4cf771418845a4d0c7149a55c0e0cb66",
+        "size_in_bytes": 3939,
+        "sha256_in_prefix": "c91316f98c81c294c3d07363d94aa31c4cf771418845a4d0c7149a55c0e0cb66"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "f57db689aed1c823d97222edcf5033f325000c06aae60f26e621906c20de7c93",
+        "size_in_bytes": 3173,
+        "sha256_in_prefix": "f57db689aed1c823d97222edcf5033f325000c06aae60f26e621906c20de7c93"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "33b17ec1a928c54119a9acc8524bf6a5c21cb98872b7afa652aceb1148d0929c",
+        "size_in_bytes": 2919,
+        "sha256_in_prefix": "33b17ec1a928c54119a9acc8524bf6a5c21cb98872b7afa652aceb1148d0929c"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/__main__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0cc5918e97c6188afeb9aaa805f9d4d3160e008bfaba5c0f36ca08f322dc1385",
+        "size_in_bytes": 2606,
+        "sha256_in_prefix": "0cc5918e97c6188afeb9aaa805f9d4d3160e008bfaba5c0f36ca08f322dc1385"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/_init_helper.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ff6c199da85fb76752aa773382b1a96b620addff6a247c18221c272027c8ccdf",
+        "size_in_bytes": 842,
+        "sha256_in_prefix": "ff6c199da85fb76752aa773382b1a96b620addff6a247c18221c272027c8ccdf"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/_patch_numpy.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ca678262b2feb0db85ef55a5f269f71914fd3855343b40795c5a564aac9c2422",
+        "size_in_bytes": 7920,
+        "sha256_in_prefix": "ca678262b2feb0db85ef55a5f269f71914fd3855343b40795c5a564aac9c2422"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/_patch_startup.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6c26193c14b35e300b69a5f2091750c7f52e8eb39100b1b47a4cef8ecbecdacd",
+        "size_in_bytes": 433,
+        "sha256_in_prefix": "6c26193c14b35e300b69a5f2091750c7f52e8eb39100b1b47a4cef8ecbecdacd"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/_version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "604bf386a5ea62fcee4010c9b85384735c3c7f4d6e03dbf118464b16340f2818",
+        "size_in_bytes": 169,
+        "sha256_in_prefix": "604bf386a5ea62fcee4010c9b85384735c3c7f4d6e03dbf118464b16340f2818"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/patch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "467f53741b419ca7c35383370ff36dd3cdb4b87b63d6732423d02c88403dbda1",
+        "size_in_bytes": 5587,
+        "sha256_in_prefix": "467f53741b419ca7c35383370ff36dd3cdb4b87b63d6732423d02c88403dbda1"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/__pycache__/with_patch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6972b0267fdf481279ca485ff0d2597d790e444fa325c1c27cc25151cf1e3688",
+        "size_in_bytes": 3339,
+        "sha256_in_prefix": "6972b0267fdf481279ca485ff0d2597d790e444fa325c1c27cc25151cf1e3688"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/_init_helper.py",
+        "path_type": "hardlink",
+        "sha256": "cc0fbbfba16dfb6b341ca7dff236fab77306acfc53b644ac5d1e768e57705440",
+        "size_in_bytes": 2027,
+        "sha256_in_prefix": "cc0fbbfba16dfb6b341ca7dff236fab77306acfc53b644ac5d1e768e57705440"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/_patch_numpy.py",
+        "path_type": "hardlink",
+        "sha256": "cdfee3a2025b586f232b17c5ac4e7288ce1ed2b54038471a26bac72f640573be",
+        "size_in_bytes": 6407,
+        "sha256_in_prefix": "cdfee3a2025b586f232b17c5ac4e7288ce1ed2b54038471a26bac72f640573be"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/_patch_startup.py",
+        "path_type": "hardlink",
+        "sha256": "16dd4ddf522dc947e29c8c88bc4d89691f181b1f12391e0997b4af0547df5b71",
+        "size_in_bytes": 1714,
+        "sha256_in_prefix": "16dd4ddf522dc947e29c8c88bc4d89691f181b1f12391e0997b4af0547df5b71"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/_version.py",
+        "path_type": "hardlink",
+        "sha256": "5fda537861c8619b433a67dbf699e7d8312a599300c9a3e5a9d170121b2e4af9",
+        "size_in_bytes": 22,
+        "sha256_in_prefix": "5fda537861c8619b433a67dbf699e7d8312a599300c9a3e5a9d170121b2e4af9"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/interfaces/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d860d3e6eec50d3ea508555ae7f95a509e66044e4498a714aac0f6b2fd43cbb7",
+        "size_in_bytes": 1614,
+        "sha256_in_prefix": "d860d3e6eec50d3ea508555ae7f95a509e66044e4498a714aac0f6b2fd43cbb7"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/interfaces/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "451a1b923e52ffe69b5f069bfab8dcc92a5524ffced447107ebb57cf183e5328",
+        "size_in_bytes": 241,
+        "sha256_in_prefix": "451a1b923e52ffe69b5f069bfab8dcc92a5524ffced447107ebb57cf183e5328"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/interfaces/__pycache__/_numpy_random.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ec81f9f0f1019242dcaa8d2a6c7663d2494dffefdecfeb9214edb2d2d22d6e93",
+        "size_in_bytes": 28862,
+        "sha256_in_prefix": "ec81f9f0f1019242dcaa8d2a6c7663d2494dffefdecfeb9214edb2d2d22d6e93"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/interfaces/__pycache__/numpy_random.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0bba7bd571f8d0a51e58438170b758f11e84dcc88868bb5c636cd0afa2c741aa",
+        "size_in_bytes": 2024,
+        "sha256_in_prefix": "0bba7bd571f8d0a51e58438170b758f11e84dcc88868bb5c636cd0afa2c741aa"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/interfaces/_numpy_random.py",
+        "path_type": "hardlink",
+        "sha256": "e645d8118c832445b655902a543dd8dd6d1d8fb99050ba0ac02b7907fd273475",
+        "size_in_bytes": 21385,
+        "sha256_in_prefix": "e645d8118c832445b655902a543dd8dd6d1d8fb99050ba0ac02b7907fd273475"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/interfaces/numpy_random.py",
+        "path_type": "hardlink",
+        "sha256": "fd271f8329027dd2d31149d06426d55ce08cc7682c38b3aedf53e80918eceee2",
+        "size_in_bytes": 3218,
+        "sha256_in_prefix": "fd271f8329027dd2d31149d06426d55ce08cc7682c38b3aedf53e80918eceee2"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/mklrand.cp311-win_amd64.lib",
+        "path_type": "hardlink",
+        "sha256": "84690d920de1b88dbbb64bde989b0b30419660652fce2aba84a59c10302f5eda",
+        "size_in_bytes": 2012,
+        "sha256_in_prefix": "84690d920de1b88dbbb64bde989b0b30419660652fce2aba84a59c10302f5eda"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/mklrand.cp311-win_amd64.pyd",
+        "path_type": "hardlink",
+        "sha256": "a088e7edf7f1148f9bedf016fbc9156b56ef284cf36b43b79087bbd8a79c935e",
+        "size_in_bytes": 773960,
+        "sha256_in_prefix": "a088e7edf7f1148f9bedf016fbc9156b56ef284cf36b43b79087bbd8a79c935e"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/patch.py",
+        "path_type": "hardlink",
+        "sha256": "7f9f3902284115779dc015d52d8c482b77634fa6789c02890676e2b4d566ab58",
+        "size_in_bytes": 5016,
+        "sha256_in_prefix": "7f9f3902284115779dc015d52d8c482b77634fa6789c02890676e2b4d566ab58"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f89e16b8e50a7b078acd62af3debc56e02c82c4d9b34fee92551fa827523ce74",
+        "size_in_bytes": 1545,
+        "sha256_in_prefix": "f89e16b8e50a7b078acd62af3debc56e02c82c4d9b34fee92551fa827523ce74"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f7445a2220c73a7dc9bcf156eaee1017ad1315963a19d9be811bdc793f8022e7",
+        "size_in_bytes": 155,
+        "sha256_in_prefix": "f7445a2220c73a7dc9bcf156eaee1017ad1315963a19d9be811bdc793f8022e7"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/__pycache__/test_cli.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "07e00c1b8b682272acf35636f674c53ae607b2e88b8d22ad0146d12a06646588",
+        "size_in_bytes": 7706,
+        "sha256_in_prefix": "07e00c1b8b682272acf35636f674c53ae607b2e88b8d22ad0146d12a06646588"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/__pycache__/test_patch.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "feea0266b95912bbd3600a180eb8fb9583d99ce1811e2bae584892954b9ab7ed",
+        "size_in_bytes": 6336,
+        "sha256_in_prefix": "feea0266b95912bbd3600a180eb8fb9583d99ce1811e2bae584892954b9ab7ed"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/__pycache__/test_random.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4b928cb0daf9e2cf1ee7ce25c86926c0ee6055e7aa554a2768a3ad394fc9c1a4",
+        "size_in_bytes": 72210,
+        "sha256_in_prefix": "4b928cb0daf9e2cf1ee7ce25c86926c0ee6055e7aa554a2768a3ad394fc9c1a4"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/test_cli.py",
+        "path_type": "hardlink",
+        "sha256": "ad92b626a3e2ae599454c1660d8aa1fecd2c0ec1a9fe2fae45991d4b22062673",
+        "size_in_bytes": 5408,
+        "sha256_in_prefix": "ad92b626a3e2ae599454c1660d8aa1fecd2c0ec1a9fe2fae45991d4b22062673"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/test_patch.py",
+        "path_type": "hardlink",
+        "sha256": "64601a0ddfafb4663e204fae54e30205d8b5a6ae3b958f7c411e294a466fd44e",
+        "size_in_bytes": 4342,
+        "sha256_in_prefix": "64601a0ddfafb4663e204fae54e30205d8b5a6ae3b958f7c411e294a466fd44e"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/test_random.py",
+        "path_type": "hardlink",
+        "sha256": "cd163ae673212850edbd5ee38e37b6e5f0b3e11cf8e55f13fe5760cb22147c31",
+        "size_in_bytes": 43030,
+        "sha256_in_prefix": "cd163ae673212850edbd5ee38e37b6e5f0b3e11cf8e55f13fe5760cb22147c31"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/third_party/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f89e16b8e50a7b078acd62af3debc56e02c82c4d9b34fee92551fa827523ce74",
+        "size_in_bytes": 1545,
+        "sha256_in_prefix": "f89e16b8e50a7b078acd62af3debc56e02c82c4d9b34fee92551fa827523ce74"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/third_party/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6de60abb3983531050b7d848c34e6ad060979104dc8cb7247942cc8d057030a1",
+        "size_in_bytes": 167,
+        "sha256_in_prefix": "6de60abb3983531050b7d848c34e6ad060979104dc8cb7247942cc8d057030a1"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/third_party/__pycache__/test_numpy_random.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "276a0ed8aa46aafa1ea1e3f53bae89af0328cffcaf8a6ec0c160bbca9841db36",
+        "size_in_bytes": 71481,
+        "sha256_in_prefix": "276a0ed8aa46aafa1ea1e3f53bae89af0328cffcaf8a6ec0c160bbca9841db36"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/third_party/__pycache__/test_numpy_regression_randomstate.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "afd93b02d11e53280c9ba1087be3f542ed15302e9753665a74287e2f7b2204dc",
+        "size_in_bytes": 13331,
+        "sha256_in_prefix": "afd93b02d11e53280c9ba1087be3f542ed15302e9753665a74287e2f7b2204dc"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/third_party/test_numpy_random.py",
+        "path_type": "hardlink",
+        "sha256": "a4d2db313503a62037766caf1c53036f9f930a1b31b41d34bc8040427930a5f2",
+        "size_in_bytes": 40453,
+        "sha256_in_prefix": "a4d2db313503a62037766caf1c53036f9f930a1b31b41d34bc8040427930a5f2"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/tests/third_party/test_numpy_regression_randomstate.py",
+        "path_type": "hardlink",
+        "sha256": "75949a50d2a2f15e98c0d126aebc332bc29a5d4dde5ad6e5b419eafa7a64d410",
+        "size_in_bytes": 6587,
+        "sha256_in_prefix": "75949a50d2a2f15e98c0d126aebc332bc29a5d4dde5ad6e5b419eafa7a64d410"
+      },
+      {
+        "_path": "Lib/site-packages/mkl_random/with_patch.py",
+        "path_type": "hardlink",
+        "sha256": "bfa8574d9b85780b29e77a4498c540c22d1ac2ec0dd71475d6f13df4f977f104",
+        "size_in_bytes": 3519,
+        "sha256_in_prefix": "bfa8574d9b85780b29e77a4498c540c22d1ac2ec0dd71475d6f13df4f977f104"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\MSI-PC\\anaconda3\\pkgs\\mkl_random-1.5.0-py311hf1216d0_0",
+    "type": 1
+  }
+}
